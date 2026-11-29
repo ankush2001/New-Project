@@ -1,0 +1,30 @@
+[
+ {
+  "id": "TT-027",
+  "order": 1,
+  "status": "UPLOADED 29 Nov 15:19 IST run - do not upload again",
+  "format": "guide",
+  "pillar": "easter eggs",
+  "video": "https://raw.githubusercontent.com/ankush2001/New-Project/media-20261129/GUIDE-egg.mp4",
+  "length_sec": 18.4,
+  "title": "How to find the real Easter egg in GTA 6 🥚",
+  "publish_ist": "2026-11-29 21:30",
+  "publish_at": "2026-11-29T16:00:00Z",
+  "youtube": "https://youtu.be/NkHyIRqBG1o",
+  "qa": "whisper check matches the script (4 lines + ohnePixel 'Oh my god! You can throw it!'); 9:16 crop 608x1080 at x 640 of two ohnePixel clips joined (his big facecam bottom-left out, notification box and THROW/AIM prompts out); EASTER EGG button prompt seconds (19-21) not kept; pole-blocked second cut; the influencer clip (he kills her) not used"
+ },
+ {
+  "id": "TT-028",
+  "order": 2,
+  "status": "UPLOADED 29 Nov 15:19 IST run - do not upload again",
+  "format": "guide",
+  "pillar": "easter eggs / nostalgia",
+  "video": "https://raw.githubusercontent.com/ankush2001/New-Project/media-20261129/GUIDE-tmnt.mp4",
+  "length_sec": 20.0,
+  "title": "How to find the Ninja Turtles in GTA 6 🐢",
+  "publish_ist": "2026-11-30 05:30",
+  "publish_at": "2026-11-30T00:00:00Z",
+  "youtube": "https://youtu.be/FoSyDHXPVFY",
+  "qa": "whisper check matches the script (4 lines + NickEh30 'They're there! The Ninja Turtles!' and 'That's the Easter egg, guys!'); night footage brightened (eq gamma 1.35); crop 523x930 at x 480 (facecam top-left and his burned stream captions at the bottom out); seconds where he picks up a turtle and the black frame at 29.5 not kept"
+ }
+]

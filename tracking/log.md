@@ -288,3 +288,11 @@ Learn: channel Shorts median (>24 h old) = 35 views; 3x = 105. Above it: TT-001 
 - Uploads in the rolling 24 h: 4 (2 at 12:05 IST, 2 at 15:18 IST).
 - Tools: narrate.py now takes a per-beat "cap_y" (captions off the Thrax stats panel) and the caption tail after a line is 0.05 s (was 0.3 s, it overlapped the next line's first chunk).
 - Scouted and dropped: HasanAbi polar bear (protest scene, bear attacks NPCs), TypicalGamer money glitch (cocaine stash), CohhCarnage tiger attack (no matching facts), CoachBoop "easter eggs" (a race), Quin69 (stream-ending screen).
+
+## Run 2026-11-29 14:43 IST (scheduled, afternoon; Mac online; no morning run today)
+- Channel viewCount 15,486 at ~14:50 IST (+4,572 since 10,914 at the 28 Nov run). Subscribers 4. Guides: TT-025 Bugatti 1,212, TT-022 Bigfoot 1,206, TT-024 Gary 1,170, TT-026 pink Porsche 1,141, TT-023 SOS island 1,099, TT-021 dog 988, TT-020 UFO 12. Analytics rows still end on 26 Nov.
+- Uploaded 2 new guides, private + publishAt, verified in the response:
+  - TT-027 GUIDE "How to find the real Easter egg in GTA 6 🥚" publishAt 2026-11-29T16:00:00Z = 21:30 IST - https://youtu.be/NkHyIRqBG1o (18.4 s, 1080x1920 60 fps, ohnePixel https://www.twitch.tv/ohnepixel/clip/BluePolishedDonutTheRinger-PqVlJPxLS5w9gGjg + https://www.twitch.tv/ohnepixel/clip/CarefulImportantTapirFloof-rPcx6PUVIzUxxIQZ, media-20261129/GUIDE-egg.mp4). Description question edited after upload (removed the one-source '7 minutes').
+  - TT-028 GUIDE "How to find the Ninja Turtles in GTA 6 🐢" publishAt 2026-11-30T00:00:00Z = 05:30 IST 30 Nov - https://youtu.be/FoSyDHXPVFY (20.0 s, 1080x1920 60 fps, NickEh30 https://www.twitch.tv/nickeh30/clip/ModernDeliciousZebraTooSpicy-3khcXon00AOKSp8W, media-20261129/GUIDE-tmnt.mp4).
+- 23:30 IST slot left empty (no third Short passed; bank empty). Uploads in this quota day (reset 13:30 IST): 2 -> the 30 Nov morning run may upload up to 3 (max 2 by its rule).
+- Quota used this run: 3 search.list (300) + 2 uploads (3,200) + 1 videos.update (50) + small reads.
