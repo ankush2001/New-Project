@@ -296,3 +296,4 @@ Learn: channel Shorts median (>24 h old) = 35 views; 3x = 105. Above it: TT-001 
   - TT-028 GUIDE "How to find the Ninja Turtles in GTA 6 🐢" publishAt 2026-11-30T00:00:00Z = 05:30 IST 30 Nov - https://youtu.be/FoSyDHXPVFY (20.0 s, 1080x1920 60 fps, NickEh30 https://www.twitch.tv/nickeh30/clip/ModernDeliciousZebraTooSpicy-3khcXon00AOKSp8W, media-20261129/GUIDE-tmnt.mp4).
 - 23:30 IST slot left empty (no third Short passed; bank empty). Uploads in this quota day (reset 13:30 IST): 2 -> the 30 Nov morning run may upload up to 3 (max 2 by its rule).
 - Quota used this run: 3 search.list (300) + 2 uploads (3,200) + 1 videos.update (50) + small reads.
+- Both processed (uploadStatus processed, private, publishAt set). Deleted hosting branches media-20261125 and media-20261126 (TT-020/021/022 all uploaded and public).
