@@ -28,3 +28,5 @@
 - 28 Nov: streamer clips often show burned game subtitles with swears and button prompts; scan the crop at 2-4 fps before choosing keep ranges, and crop the subtitle band off (495x880 from 1080p is still sharp).
 - 29 Nov: every guide lands at ~1,000-1,200 views and then flattens (7 guides, 988-1,212) - the feed gives each one test batch. Next lever is breaking that ceiling: payoff object in frame one, pop-culture/nostalgia hooks (TMNT, real Easter egg), and watch % viewed once analytics catch up.
 - 29 Nov: the fastest way to guide footage is the GTA VI 24 h clips page scrolled deep (120+ clips): clip titles like 'finds tmnt' or 'gta-6-tower-easter-egg' appear there hours after a find; big streamer Clips tabs rarely name secrets.
+- 30 Nov: first guide retention numbers: Bigfoot 62.7% of 22.7 s, jet ski dog 67.8% of 27.5 s - viewers leave around second 14-19, so steps after ~18 s are seen by under half; aim 18-22 s.
+- 30 Nov: news Shorts over driving footage must mute the streamer audio (in-game radio = real copyrighted songs); music.py's original synth bed under the narrator replaces it.

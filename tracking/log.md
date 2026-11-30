@@ -297,3 +297,8 @@ Learn: channel Shorts median (>24 h old) = 35 views; 3x = 105. Above it: TT-001 
 - 23:30 IST slot left empty (no third Short passed; bank empty). Uploads in this quota day (reset 13:30 IST): 2 -> the 30 Nov morning run may upload up to 3 (max 2 by its rule).
 - Quota used this run: 3 search.list (300) + 2 uploads (3,200) + 1 videos.update (50) + small reads.
 - Both processed (uploadStatus processed, private, publishAt set). Deleted hosting branches media-20261125 and media-20261126 (TT-020/021/022 all uploaded and public).
+
+## Run 2026-11-30 09:44 IST (scheduled, MORNING; Mac online)
+- Channel viewCount 16,951 at ~09:50 IST (+1,465 since 15,486 at the 29 Nov afternoon run). Subscribers 6. TT-027 1,409, TT-025 1,350, TT-024 1,237, TT-022 1,207, TT-026 1,144, TT-023 1,108, TT-021 989, TT-028 750 (~4 h), TT-020 12. Analytics now have guide rows: Bigfoot 62.7% viewed, dog 67.8%.
+- Uploaded TT-029 NEWS "GTA 6 just made music history 🎵" private, publishAt 2026-11-30T12:00:00Z = 17:30 IST - https://youtu.be/ieVh26o1w0M (24.5 s, 1080x1920 60 fps, media-20261130/NEWS-album.mp4). Verified privacyStatus private + publishAt in the response. Credits: Maximilian_DOOD https://www.twitch.tv/maximilian_dood/clip/RacyUninterestedSnakeTooSpicy-3wRyMvcKgGLMC6dv, CohhCarnage https://www.twitch.tv/cohhcarnage/clip/ShortBigCheeseDendiFace-p1EOD72t0a-EAV1R, LanceSavali https://www.twitch.tv/lancesavali/clip/CrazyEphemeralSproutThunBeast-Jw4BdvxBJzCohZ9Z. Sources: Billboard, Complex, Inquisitr (+ Rolling Stone, Pitchfork headlines), 30 Nov.
+- 19:30 IST left empty (no guide footage passed, bank empty). Quota day (reset 13:30 IST 29 Nov): 3 uploads so far (2 at 15:19 IST 29 Nov + 1 now), 2 search.list this run.

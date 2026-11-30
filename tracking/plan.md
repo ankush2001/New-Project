@@ -2,6 +2,26 @@
 
 Each run: trends with proof, yesterday's experiment result, then one line per slot (format, theme, why) and ONE experiment with its success measure. Mix about 70% exploit / 30% explore. Formats: story, gag, curiosity, series, countdown, hindi-guide, hindi-news.
 
+## 2026-11-30 morning (09:44 IST run, scheduled; Mac online)
+Channel: viewCount 16,951 at ~09:50 IST (15,486 at the 29 Nov afternoon run = +1,465 in ~19 h). Subscribers 6 (+2; 0.35 per 1,000 views). Not stalled.
+Guides now: TT-027 real Easter egg 1,409 (~12 h, 33 likes - most likes we ever had), TT-025 Bugatti 1,350, TT-024 Gary 1,237, TT-022 Bigfoot 1,207, TT-026 Porsche 1,144, TT-023 SOS 1,108, TT-021 dog 989, TT-028 TMNT 750 (~4 h), TT-020 UFO 12.
+Retention (rule 5): analytics finally have guide rows - Bigfoot 62.7% of 22.7 s, jet ski dog 67.8% of 27.5 s (old 13-17 s clips 67-97%). So the average guide viewer leaves around second 14-19: the last step + payoff after ~18 s is seen by fewer than half. Keep guides near 18-22 s and put the payoff object in the first second.
+Trends (search.list Shorts since 27 Nov, views at ~10:00 IST):
+- Upgrades/loot locations lead: "3 Secret Upgrades Locations In GTA 6" 762K (87 s), "How to find the SECRET Cabin with INSANE Loot" 413K, "Secret Weapon Locations" 317K, "BEST FULL Diamond Watch" 184K.
+- Pop-culture how-to: "HOW TO FIND TONY MONTANA IN GTA 6" 736K (41 s) - Scarface is in our ideas list, needs footage.
+- Car locations: "Hidden BMW Location" 371K (30 s), "Hidden Vice City Car Location" 92K, "Secret Garage Code Unlocks a FREE Custom Car" 135K.
+- Tricks: "hidden Taxi Secret fast travel Trick" 208K, "Lucia SECRET Outfit Glitch" 159K, "Secret First Person Mode" 108K.
+News and community (Google News RSS 1-2 d + WebSearch):
+- REAL NEWS: "Grand Theft Auto VI: The Album" is the first video game soundtrack to hit No. 1 on the Billboard 200 (Billboard, Rolling Stone, Pitchfork, Complex, Inquisitr, 29-30 Nov). 165,000 units in the week ending 26 Nov, 57,000 vinyl; no game soundtrack had reached the top 20 before. -> TT-029 NEWS Short.
+- How-to demand from big outlets: free R32 Skyline clone (Traxion.GG), police Lamborghini / Valiant Tempesta (GameRant, Indiatimes, Beebom, TechStory), Paul Walker Eclipse (Mobalytics, Gfinity, games.gg + 29 Nov sources), Undead Nightmare easter egg in a Leonida garage (destroy all fanboys), Dexter's apartment (DualShockers), Brainwashing questline permanent Focus boost (VGC walkthrough 29 Nov), BuckMe bank limit (VICE). All need streamer footage.
+- Player talk (not news): stash-bag money glitch (several outlets), weather stuck sunny after the patch (VICE, IGN, Indiatimes - Yahoo Tech says Rockstar announced a weather fix; only one outlet, so no news Short), clone-bunker theory (X post, story spoiler - skip), sheriff warning to parents (The Independent - not for this channel).
+Twitch: 24 h page (138 clips) and 7 d / 30 d pages searched for secret titles; opened 12 clips. Nothing showed a covered-by-two-sources secret: ohnePixel "Saw horror"/"kidnapped" (captivity horror, dark), kyootbot "creepy girl" (body framing), PaigeTheWitch (static), blau (IRL), Aryssa614 alien = a deer + swears, spirit animal (white void with cows, unclear), NickEh30 trick (fire near pedestrians), JakeyTV car showroom (mission). TypicalGamer, LIRIK, Cohh 7 d tabs: no secret clips.
+Yesterday's experiment (pop-culture egg guides, success = 1,500+ at 24 h): real Easter egg 1,409 at ~12 h with 33 likes - on track; TMNT 750 at ~4 h. Judge in the afternoon run.
+Today:
+- TT-029 NEWS (music record) "GTA 6 just made music history 🎵" - 17:30 IST 30 Nov (12:00 UTC) - https://youtu.be/ieVh26o1w0M. 24.5 s: night highway (Maximilian_DOOD), radio wheel (LanceSavali), country drive (CohhCarnage); streamer audio muted (radio songs = copyright), our own music.py synth bed under the narrator. Why: biggest real GTA 6 story of the day, non-gamer hook (music charts), first English news Short.
+- 19:30 IST left EMPTY: no guide footage passed and the bank is empty. The afternoon run may fill 19:30 (it is in the next quota day).
+Experiment: first N news Short. Success = 1,000+ views at 24 h (guide level) and 60%+ viewed.
+
 ## 2026-11-29 afternoon (14:43 IST run, scheduled; Mac online; no morning run happened today - the morning schedule starts tomorrow)
 Channel: viewCount 15,486 at ~14:50 IST (10,914 at the 28 Nov run = +4,572 in 24 h). Subscribers 4 (0.26 per 1,000 views). Not stalled.
 Guides at ~14:50 IST: TT-025 Bugatti 1,212 (~9 h), TT-022 Bigfoot 1,206, TT-024 Gary 1,170, TT-026 pink Porsche 1,141, TT-023 SOS island 1,099, TT-021 dog 988, TT-020 UFO 12. Likes 9-21 each. Every guide lands at ~1,000-1,200 and then flattens - the feed gives each guide one test batch and none breaks out yet.

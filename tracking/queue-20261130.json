@@ -1,0 +1,16 @@
+[
+ {
+  "id": "TT-029",
+  "order": 1,
+  "status": "UPLOADED 30 Nov morning run - do not upload again",
+  "format": "news",
+  "pillar": "news (music record)",
+  "video": "https://raw.githubusercontent.com/ankush2001/New-Project/media-20261130/NEWS-album.mp4",
+  "length_sec": 24.5,
+  "title": "GTA 6 just made music history 🎵",
+  "publish_ist": "2026-11-30 17:30",
+  "publish_at": "2026-11-30T12:00:00Z",
+  "youtube": "https://youtu.be/ieVh26o1w0M",
+  "qa": "whisper check matches the 5-line script; 9:16 crops 608x1080 at x 656 (facecams, minimap, chat out); streamer audio muted (radio songs), original music.py bed at 0.55 ducked to 0.3 under the voice; captions at cap_y 0.80 below the car"
+ }
+]
