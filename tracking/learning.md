@@ -32,3 +32,4 @@
 - 30 Nov: news Shorts over driving footage must mute the streamer audio (in-game radio = real copyrighted songs); music.py's original synth bed under the narrator replaces it.
 - 30 Nov: first guide past the ~1.2K ceiling was the pun/real-world one (real Easter egg 1,662 in 17 h) while the TMNT nostalgia guide stalled at ~760; hooks a non-gamer gets (real birdwatchers, a literal egg) look stronger than gamer nostalgia.
 - 30 Nov: streamer clips with their own live subtitles need a shorter crop (540x960 from 1080p) for the talking seconds; a WASTED card is wider than a 608 crop, show it 720 wide over a blurred fill.
+- 30 Nov: guides plateau at ~1,000-1,660 views with 63-68% viewed and 0 comments; growth pack added (payoff-first 12-18 s, numbered series + playlist, weekly long video, first comments, Instagram). Judge it by % viewed (target 80%+) and PLAYLIST/RELATED_VIDEO traffic.

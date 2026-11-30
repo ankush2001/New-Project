@@ -311,3 +311,10 @@ Learn: channel Shorts median (>24 h old) = 35 views; 3x = 105. Above it: TT-001 
   - TT-032 GUIDE "How to steal a passenger jet in GTA 6 ✈️" publishAt 2026-12-01T00:00:00Z = 05:30 IST 1 Dec - https://youtu.be/S__SQrV80Cs (22.4 s, 1080x1920 60 fps, Samwitch https://www.twitch.tv/samwitch/clip/ObeseModernKimchiAMPEnergyCherry-P7CKUHpE2LjGPYE-, media-20261130/GUIDE-jet.mp4).
 - 23:30 IST left empty (afternoon cap of 3 uploads). Quota day (reset 13:30 IST 30 Nov): 3 uploads + 3 search.list so far -> the 1 Dec morning run may upload 2 and search 2.
 - No extra bank guide built: no other footage + 2-source facts pair found (Paul Walker Eclipse and Messi egg have demand but no streamer footage).
+
+## 30 Nov 16:30 IST - live chat (Ankush: "add" the growth pack)
+- Created public playlist "GTA 6 Secrets - every hidden thing and how to find it" https://www.youtube.com/playlist?list=PLfnpr5tx7Dbs with 12 guides in order (UFO, jet ski dog, Bigfoot, Gary, Porsche, SOS island, Bugatti, real Easter egg, Ninja Turtles, parachute, birdwatching, passenger jet).
+- Renamed the 3 scheduled guides into the numbered series (snippet only; publishAt unchanged, re-checked): dS4j0EgV2oQ "GTA 6 Secret #10: the parachute box hidden on rooftops 🪂" (19:30 IST 30 Nov), BfB0AimpPFo "GTA 6 Secret #11: how to go birdwatching 🦅" (21:30 IST), S__SQrV80Cs "GTA 6 Secret #12: how to steal a passenger jet ✈️" (05:30 IST 1 Dec); playlist line added to their descriptions. Next secret number: #13.
+- First-comment test on FoSyDHXPVFY (Ninja Turtles): posted, comment id UgxWe-zDCF1yzSKZc4N4AaABAg - pin it in Studio.
+- Instagram for Business enabled in Zapier, not connected yet (Ankush must connect). TikTok (via higs) not connected and needs a per-post confirm form, so not automated.
+- Daily task prompt updated with the GROWTH PACK: payoff-first 12-18 s edits with loop ending, numbered titles + playlist add after each upload, weekly long video (first one 1 Dec afternoon run, then Sundays), question chip in the first second + one first comment per new public video, Instagram cross-post of videos that went public (once connected).
