@@ -2,6 +2,29 @@
 
 Each run: trends with proof, yesterday's experiment result, then one line per slot (format, theme, why) and ONE experiment with its success measure. Mix about 70% exploit / 30% explore. Formats: story, gag, curiosity, series, countdown, hindi-guide, hindi-news.
 
+## 2026-11-30 afternoon (14:43 IST run, scheduled; Mac online, 70% battery, unplugged)
+Channel: viewCount 18,294 at ~14:45 IST (16,951 at the morning run = +1,343 in ~5 h). Subscribers 6 (0.33 per 1,000 views). Not stalled.
+Guides now: TT-027 real Easter egg 1,662 (~17 h, 36 likes) = first guide past the ~1.2K ceiling; TT-025 Bugatti 1,364, TT-024 Gary 1,248, TT-022 Bigfoot 1,208, TT-026 Porsche 1,145, TT-023 SOS 1,117, TT-021 dog 991, TT-028 TMNT 760 (~9 h, flat since 750 at 4 h), TT-020 UFO 12. TT-029 news goes out 17:30 IST.
+Format scores (24 h+): guide median ~1,160; clip/gag/story since 23 Nov 2-101. Momentum line (3x median = 3,500) not hit.
+Retention (rule 5): analytics rows still end on 27 Nov, no new % viewed (last: Bigfoot 62.7% of 22.7 s, dog 67.8% of 27.5 s). Today's builds 16.7-22.4 s, payoff object in frame one, steps by second 5, no dead walking seconds, impact/gore frames cut.
+Trends (YouTube search.list Shorts since 28 Nov, 3 calls, views at ~15:00 IST):
+- Pop-culture easter eggs keep the biggest numbers: "Messi's hidden GTA 6 Easter egg" 842K (Rj2zJLbExd0, 32 s), "HOW TO FIND TONY MONTANA" 776K (41 s), "GTA6 HAS AN 18 YEARS EASTER EGG" 318K, "Coolest Easter Eggs" 87K; TypicalGamer's own Mario & Luigi 130K and Pennywise 76K.
+- Location how-tos: "3 Secret Upgrades Locations" 820K (87 s), "Hidden BMW Location" 380K (30 s), "Hidden Vice City Car Location" 255K (30 s), "Where to find the UFO abduction event" 287K (63 s), "Rarest Rose Gold Rolex" 104K.
+- Planes/flying are a live streamer theme (Twitch 7 d: BanksAtkin "random plane in the street" 3.3K, Chloeyummyyy "plane" 2.1K, AleksLeVO plane fins; 24 h: Samwitch "stealing a commercial jet").
+News and community (Google News RSS 1-2 d + WebSearch):
+- Real birdwatchers buying GTA 6 for its 62 bird species + wildlife logbook (IBTimes UK 18 Nov, Dexerto 16 Nov, r/birding post 1,700+ upvotes via Dexerto) -> TT-031 birds guide (non-gamer hook).
+- Airport jets: PC Gamer + GamerBlurb agree (VCIA west of Vice-Dale County, jets parked along both runways, reverse away from support trucks) -> TT-032 jet guide.
+- Parachutes: PC Gamer, Beebom, Insider Gaming agree (rooftop boxes / Ammu-Nation, equip from item wheel, press the on-screen button) -> TT-030 parachute guide.
+- How-to demand without footage yet: free R32 Skyline clone / Drifter Elegy (Traxion.GG, HotCars), Tallaloko Knife (IGN), Paul Walker Eclipse (Jalopnik + Gfinity agree today), Stephen King/Pennywise homage (ScreenRant). Player talk, not news: PS5 refunds/crashes (Notebookcheck), patch "graphics downgrade" (GameGPU, Nacionale - unconfirmed), 100% in nine days (GAMINGbible, one outlet). Weather-fix update is from 23 Nov (Complex, PC Gamer) - old, no news Short.
+Twitch: GTA VI 24 h page (167 clips) + 7 d page (255) + Clips tabs (TypicalGamer, KaiCenat, NickEh30, CohhCarnage, Lacy, Stormfall33, Jynxzi, caseoh_). Dropped: 0072Gaming (story mission), sashagrey/blau "earthquake" (IRL), Anjelica_Asa (VTuber avatar), parkenharbor (failed drug drop mission), Chloeyummyyy (pink Porsche, covered), Cohh truck flip / floating stranger (no facts), NickEh30 "new trick" (hits pedestrians, fire), MissMikkaa/Granny (body framing), Jynxzi "reference" (football talk), TypicalGamer "pirate token" (his own giveaway hunt, not verifiable).
+Yesterday's experiment (pop-culture egg guides, success = 1,500+ at 24 h): real Easter egg 1,662 at ~17 h -> SUCCESS; TMNT 760 and flat -> the pun/real-world hook beat the nostalgia hook.
+Today:
+- TT-030 GUIDE (useful how-tos) "How to get a free parachute in GTA 6 🪂" - 19:30 IST 30 Nov (14:00 UTC) - https://youtu.be/dS4j0EgV2oQ. DansGaming rooftop box + jump; ends on his fail ("Unless you forget") and WASTED. Why: parachute how-tos on 3 big sites, twist ending = loop/rewatch test.
+- TT-031 GUIDE (animals / real-world hook) "How to go birdwatching in GTA 6 🦅" - 21:30 IST 30 Nov (16:00 UTC) - https://youtu.be/BfB0AimpPFo. ohnePixel binoculars on a bald eagle + gulls, his "How cool is this game?". Why: non-gamer story (birders buying GTA 6), same lever that made the real Easter egg win.
+- TT-032 GUIDE (vehicles) "How to steal a passenger jet in GTA 6 ✈️" - 05:30 IST 1 Dec (00:00 UTC, prime) - https://youtu.be/S__SQrV80Cs. Samwitch (girl streamer) jet from VCIA, her "I think this plane will fly." Why: freshest clip (2 h old), classic GTA fantasy, planes are a live theme.
+- 23:30 IST left empty (3-upload cap for the afternoon run; quota day now has 3 uploads, the 1 Dec morning run may add 2).
+Experiment: three hook types on the same guide format - real-world/non-gamer (birds) vs classic GTA fantasy (jet) vs fail-twist ending (parachute). Success = any of them 1,500+ at 24 h; the twist one also judged on % viewed vs the other two once analytics catch up.
+
 ## 2026-11-30 morning (09:44 IST run, scheduled; Mac online)
 Channel: viewCount 16,951 at ~09:50 IST (15,486 at the 29 Nov afternoon run = +1,465 in ~19 h). Subscribers 6 (+2; 0.35 per 1,000 views). Not stalled.
 Guides now: TT-027 real Easter egg 1,409 (~12 h, 33 likes - most likes we ever had), TT-025 Bugatti 1,350, TT-024 Gary 1,237, TT-022 Bigfoot 1,207, TT-026 Porsche 1,144, TT-023 SOS 1,108, TT-021 dog 989, TT-028 TMNT 750 (~4 h), TT-020 UFO 12.

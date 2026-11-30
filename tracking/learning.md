@@ -30,3 +30,5 @@
 - 29 Nov: the fastest way to guide footage is the GTA VI 24 h clips page scrolled deep (120+ clips): clip titles like 'finds tmnt' or 'gta-6-tower-easter-egg' appear there hours after a find; big streamer Clips tabs rarely name secrets.
 - 30 Nov: first guide retention numbers: Bigfoot 62.7% of 22.7 s, jet ski dog 67.8% of 27.5 s - viewers leave around second 14-19, so steps after ~18 s are seen by under half; aim 18-22 s.
 - 30 Nov: news Shorts over driving footage must mute the streamer audio (in-game radio = real copyrighted songs); music.py's original synth bed under the narrator replaces it.
+- 30 Nov: first guide past the ~1.2K ceiling was the pun/real-world one (real Easter egg 1,662 in 17 h) while the TMNT nostalgia guide stalled at ~760; hooks a non-gamer gets (real birdwatchers, a literal egg) look stronger than gamer nostalgia.
+- 30 Nov: streamer clips with their own live subtitles need a shorter crop (540x960 from 1080p) for the talking seconds; a WASTED card is wider than a 608 crop, show it 720 wide over a blurred fill.
