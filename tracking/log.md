@@ -318,3 +318,13 @@ Learn: channel Shorts median (>24 h old) = 35 views; 3x = 105. Above it: TT-001 
 - First-comment test on FoSyDHXPVFY (Ninja Turtles): posted, comment id UgxWe-zDCF1yzSKZc4N4AaABAg - pin it in Studio.
 - Instagram for Business enabled in Zapier, not connected yet (Ankush must connect). TikTok (via higs) not connected and needs a per-post confirm form, so not automated.
 - Daily task prompt updated with the GROWTH PACK: payoff-first 12-18 s edits with loop ending, numbered titles + playlist add after each upload, weekly long video (first one 1 Dec afternoon run, then Sundays), question chip in the first second + one first comment per new public video, Instagram cross-post of videos that went public (once connected).
+
+## Run 2026-12-01 09:44 IST (scheduled, MORNING; Mac online)
+- Channel viewCount 19,707 at ~09:50 IST (+1,413 since 18,294 at the 30 Nov afternoon run). Subscribers 5. TT-027 2,501, TT-031 1,440, TT-025 1,369, TT-024 1,270, TT-022 1,206, TT-029 1,152, TT-026 1,149, TT-023 1,131, TT-030 1,020, TT-021 991, TT-028 898, TT-032 894.
+- First comments (one each, channel account): S__SQrV80Cs UgzRb-jpeO0yP5d5AKN4AaABAg, BfB0AimpPFo UgwZMP3kmXiH8hRdLPZ4AaABAg, dS4j0EgV2oQ Ugxs-Ra6zebZB93CNKd4AaABAg, ieVh26o1w0M Ugz_n4N9NwxHCvbIk4t4AaABAg - pin in Studio.
+- Uploaded 2 new guides, private + publishAt, verified in the response:
+  - TT-033 GUIDE "GTA 6 Secret #13: the ghost lady who haunts your car 👻" publishAt 2026-12-01T12:00:00Z = 17:30 IST - https://youtu.be/HYA0yCbKEQM (16.6 s, 1080x1920 60 fps, aikobliss https://www.twitch.tv/aikobliss/clip/AmorphousBraveFriseeSwiftRage-kWoEk1CbAhjpdpRf, media-20261201/GUIDE-ghost.mp4). girl-streamer.
+  - TT-034 GUIDE "GTA 6 Secret #14: the portal back to 2002 Vice City 🌴" publishAt 2026-12-01T14:00:00Z = 19:30 IST - https://youtu.be/OrSf3XrVIt0 (15.9 s, 1080x1920 60 fps, Aryssa614 https://www.twitch.tv/aryssa614/clip/AttractiveWiseCoffeeRickroll-B2zeQU8XOIzItW_m + https://www.twitch.tv/aryssa614/clip/ExcitedDullFerretSmoocherZ-bKPHOeljWhsg7HA4, media-20261201/GUIDE-vc.mp4). girl-streamer.
+- Playlist PLfnpr5tx7Dbs: added HYA0yCbKEQM (position 12) and OrSf3XrVIt0 (position 13).
+- Instagram: no InstagramBusinessCLIAPI connection - skipped.
+- Quota day (reset 13:30 IST 30 Nov): 5 uploads now (3 afternoon + 2 now) = the cap; 1 search.list this run; 4 comments + 2 playlist inserts. No more uploads before 13:30 IST.
