@@ -328,3 +328,13 @@ Learn: channel Shorts median (>24 h old) = 35 views; 3x = 105. Above it: TT-001 
 - Playlist PLfnpr5tx7Dbs: added HYA0yCbKEQM (position 12) and OrSf3XrVIt0 (position 13).
 - Instagram: no InstagramBusinessCLIAPI connection - skipped.
 - Quota day (reset 13:30 IST 30 Nov): 5 uploads now (3 afternoon + 2 now) = the cap; 1 search.list this run; 4 comments + 2 playlist inserts. No more uploads before 13:30 IST.
+
+## Run 2026-12-01 14:43 IST (scheduled, AFTERNOON, long-video day; Mac online, 79% battery, unplugged)
+- Channel viewCount 23,764 at ~14:45 IST (19,707 at the morning run; per-video counts only ~+300 - the channel counter caught up). Subscribers 5. TT-027 2,588, TT-031 1,520, TT-025 1,371, TT-024 1,270, TT-022 1,206, TT-029 1,177, TT-026 1,151, TT-023 1,131, TT-030 1,026, TT-021 991, TT-032 967, TT-028 911.
+- Uploaded LONG-004 "Every GTA 6 Secret So Far (#1-#14) - how to find them all" private, publishAt 2026-12-01T18:00:00Z = 23:30 IST - https://youtu.be/Pl_vaORxR0c (7:48, 1920x1080 30 fps, 85 MB, media-20261201/LONG-004.mp4). Verified private + publishAt + processed. Built in ~/faceless-shorts/long002 (mk.py, lines.txt, long.json). OmniVoice made garbage audio on 4 of 16 lines (whisper heard 'Thanks for watching!'); regenerated and re-checked every line with long002/chk.py before the final build.
+- Custom thumbnail refused by YouTube ("doesn't have permissions to upload and set custom video thumbnails" - phone verification needed). Thumbnail file: media-20261201/LONG-004-thumb.jpg.
+- Playlist PLfnpr5tx7Dbs: added Pl_vaORxR0c at position 0.
+- videos.update (snippet): added "Watch every secret in one video: https://youtu.be/Pl_vaORxR0c" (and the playlist line where it was missing) to all 14 guides: 8siY-SO0fLM, 7YhiqPU5fmU, dRNodA7eunQ, oEzqQojNUCI, tYqnUEFtL9E, 7XwzGf9mJRg, G0CV-e78wNo, NkHyIRqBG1o, FoSyDHXPVFY, dS4j0EgV2oQ, BfB0AimpPFo, S__SQrV80Cs, HYA0yCbKEQM, OrSf3XrVIt0. HYA0yCbKEQM / OrSf3XrVIt0 re-checked: still private with publishAt 12:00Z / 14:00Z.
+- No new Shorts: nothing passed (no fresh secret footage with two-source facts), bank empty. 21:30, 23:30 (now the long) and 05:30 Short slots: only the long.
+- First comments: none due (no video went public since the morning run; TT-033 and TT-034 go public 17:30 / 19:30 - next run comments on them). Instagram: no InstagramBusinessCLIAPI connection - skipped.
+- Quota day (reset 13:30 IST 1 Dec): 1 upload, 3 search.list, 14 videos.update, 1 playlist insert, small reads (~3,000 units). The 2 Dec morning run may upload 2 (cap) and search 2.

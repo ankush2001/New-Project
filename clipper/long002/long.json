@@ -1,0 +1,223 @@
+{
+ "out": "LONG-004.mp4",
+ "size": [
+  1920,
+  1080
+ ],
+ "fps": 30,
+ "vbitrate": "1350k",
+ "music": "music.wav",
+ "music_db": -20,
+ "whisper_py": "/Users/ankushchoudhary/faceless-shorts/whisper-venv/bin/python",
+ "seq": [
+  {
+   "type": "clip",
+   "file": "renders/s14.mp4",
+   "a": 3.4,
+   "b": 6.6
+  },
+  {
+   "type": "card",
+   "vo": "vo/l1.wav",
+   "bg": "renders/s14.mp4",
+   "bg_t": 4.0,
+   "big": "EVERY GTA 6 SECRET",
+   "sub": "#1-#14 AND HOW TO FIND THEM"
+  },
+  {
+   "type": "card",
+   "vo": "vo/l2.wav",
+   "bg": "renders/s01.mp4",
+   "bg_t": 2.0,
+   "big": "#1",
+   "sub": "THE REAL UFO"
+  },
+  {
+   "type": "clip",
+   "file": "renders/s01.mp4",
+   "auto_mute": true
+  },
+  {
+   "type": "card",
+   "vo": "vo/l3.wav",
+   "bg": "renders/s02.mp4",
+   "bg_t": 2.0,
+   "big": "#2",
+   "sub": "THE JET SKI DOG"
+  },
+  {
+   "type": "clip",
+   "file": "renders/s02.mp4",
+   "auto_mute": true
+  },
+  {
+   "type": "card",
+   "vo": "vo/l4.wav",
+   "bg": "renders/s03.mp4",
+   "bg_t": 2.0,
+   "big": "#3",
+   "sub": "BIGFOOT"
+  },
+  {
+   "type": "clip",
+   "file": "renders/s03.mp4",
+   "auto_mute": true
+  },
+  {
+   "type": "card",
+   "vo": "vo/l5.wav",
+   "bg": "renders/s04.mp4",
+   "bg_t": 2.0,
+   "big": "#4",
+   "sub": "GARY THE GATOR"
+  },
+  {
+   "type": "clip",
+   "file": "renders/s04.mp4",
+   "auto_mute": true
+  },
+  {
+   "type": "card",
+   "vo": "vo/l6.wav",
+   "bg": "renders/s05.mp4",
+   "bg_t": 2.0,
+   "big": "#5",
+   "sub": "THE PINK GROWLER"
+  },
+  {
+   "type": "clip",
+   "file": "renders/s05.mp4",
+   "auto_mute": true
+  },
+  {
+   "type": "card",
+   "vo": "vo/l7.wav",
+   "bg": "renders/s06.mp4",
+   "bg_t": 2.0,
+   "big": "#6",
+   "sub": "THE SOS ISLAND"
+  },
+  {
+   "type": "clip",
+   "file": "renders/s06.mp4",
+   "auto_mute": true
+  },
+  {
+   "type": "card",
+   "vo": "vo/l8.wav",
+   "bg": "renders/s07.mp4",
+   "bg_t": 2.0,
+   "big": "#7",
+   "sub": "THE SECRET BUGATTI"
+  },
+  {
+   "type": "clip",
+   "file": "renders/s07.mp4",
+   "auto_mute": true
+  },
+  {
+   "type": "card",
+   "vo": "vo/l9.wav",
+   "bg": "renders/s08.mp4",
+   "bg_t": 2.0,
+   "big": "#8",
+   "sub": "THE REAL EASTER EGG"
+  },
+  {
+   "type": "clip",
+   "file": "renders/s08.mp4",
+   "auto_mute": true
+  },
+  {
+   "type": "clip",
+   "file": "renders/s08b.mp4",
+   "auto_mute": true
+  },
+  {
+   "type": "card",
+   "vo": "vo/l10.wav",
+   "bg": "renders/s09.mp4",
+   "bg_t": 2.0,
+   "big": "#9",
+   "sub": "THE NINJA TURTLES"
+  },
+  {
+   "type": "clip",
+   "file": "renders/s09.mp4",
+   "auto_mute": true
+  },
+  {
+   "type": "card",
+   "vo": "vo/l11.wav",
+   "bg": "renders/s10.mp4",
+   "bg_t": 2.0,
+   "big": "#10",
+   "sub": "FREE PARACHUTES"
+  },
+  {
+   "type": "clip",
+   "file": "renders/s10.mp4",
+   "auto_mute": true
+  },
+  {
+   "type": "card",
+   "vo": "vo/l12.wav",
+   "bg": "renders/s11.mp4",
+   "bg_t": 2.0,
+   "big": "#11",
+   "sub": "BIRDWATCHING"
+  },
+  {
+   "type": "clip",
+   "file": "renders/s11.mp4",
+   "auto_mute": true
+  },
+  {
+   "type": "card",
+   "vo": "vo/l13.wav",
+   "bg": "renders/s12.mp4",
+   "bg_t": 2.0,
+   "big": "#12",
+   "sub": "A PASSENGER JET"
+  },
+  {
+   "type": "clip",
+   "file": "renders/s12.mp4",
+   "auto_mute": true
+  },
+  {
+   "type": "card",
+   "vo": "vo/l14.wav",
+   "bg": "renders/s13.mp4",
+   "bg_t": 2.0,
+   "big": "#13",
+   "sub": "THE GHOST LADY"
+  },
+  {
+   "type": "clip",
+   "file": "renders/s13.mp4",
+   "auto_mute": true
+  },
+  {
+   "type": "card",
+   "vo": "vo/l15.wav",
+   "bg": "renders/s14.mp4",
+   "bg_t": 2.0,
+   "big": "#14",
+   "sub": "THE 2002 PORTAL"
+  },
+  {
+   "type": "clip",
+   "file": "renders/s14.mp4",
+   "auto_mute": true
+  },
+  {
+   "type": "card",
+   "vo": "vo/l16.wav",
+   "bg": "renders/s01.mp4",
+   "bg_t": 30.0,
+   "big": "WHICH ONE FIRST?",
+   "sub": "MORE SECRETS EVERY DAY"
+  }
+ ]
+}
