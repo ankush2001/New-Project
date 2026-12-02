@@ -338,3 +338,13 @@ Learn: channel Shorts median (>24 h old) = 35 views; 3x = 105. Above it: TT-001 
 - No new Shorts: nothing passed (no fresh secret footage with two-source facts), bank empty. 21:30, 23:30 (now the long) and 05:30 Short slots: only the long.
 - First comments: none due (no video went public since the morning run; TT-033 and TT-034 go public 17:30 / 19:30 - next run comments on them). Instagram: no InstagramBusinessCLIAPI connection - skipped.
 - Quota day (reset 13:30 IST 1 Dec): 1 upload, 3 search.list, 14 videos.update, 1 playlist insert, small reads (~3,000 units). The 2 Dec morning run may upload 2 (cap) and search 2.
+
+## Run 2026-12-02 09:44 IST (scheduled, MORNING; Mac online, on AC)
+- Channel viewCount 25,575 at ~09:50 IST (+1,811 since 23,764 at the 1 Dec afternoon run). Subscribers 5. TT-027 2,605, TT-031 1,727, TT-025 1,373, TT-024 1,276, TT-034 1,244, TT-022 1,206, TT-029 1,205, TT-026 1,151, TT-023 1,134, TT-033 1,112, TT-032 1,034, TT-030 1,028, TT-028 998, TT-021 992, LONG-004 1.
+- Uploaded 1 new guide, private + publishAt, verified in the response:
+  - TT-035 GUIDE "GTA 6 Secret #15: get abducted and dream of alien eggs 👽" publishAt 2026-12-02T12:00:00Z = 17:30 IST - https://youtu.be/CCxaUptXf9Q (16.4 s, 1080x1920 60 fps, catsen https://www.twitch.tv/catsen/clip/AmazonianAthleticMouseFeelsBadMan-XE0KeH2T1zbwA7go + https://www.twitch.tv/catsen/clip/RamshackleRelievedLasagnaSMOrc-prDydOHo6UPAmCra, Vinesauce https://www.twitch.tv/vinesauce/clip/CoyCoySparrowEleGiggle--KTUnYBUEwu0nmvL, media-20261202/GUIDE-alien.mp4). girl-streamer.
+- Playlist PLfnpr5tx7Dbs: added CCxaUptXf9Q (position 15).
+- First comments (one each, channel account): HYA0yCbKEQM Ugz-4azXNtNdWZb-b-d4AaABAg, OrSf3XrVIt0 Ugw7CsiTFMKbLl_rIT94AaABAg, Pl_vaORxR0c Ugx-cgUfPW-XEm5ywiR4AaABAg - pin in Studio.
+- 19:30 IST slot empty: nothing else passed (no footage for the checked ideas; bank empty).
+- Instagram: no InstagramBusinessCLIAPI connection - skipped.
+- Quota day (reset 13:30 IST 1 Dec): 1 upload this run (2 total incl. LONG-004), 2 search.list, 1 playlist insert, 3 comments, small reads.

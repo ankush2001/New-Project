@@ -37,3 +37,5 @@
 - 1 Dec: dark night clips: pre-render with eq=gamma=1.5 and overlay the original facecam back; ffmpeg delogo with enable='between(t,a,b)' cleanly removes moving button prompts (OPEN) on dark footage.
 - 1 Dec: OmniVoice silently returns noise on some lines (4 of 16 in the long video); always run long002/chk.py (faster-whisper, no VAD, numpy input) on every narration wav - garbage shows up as 'Thanks for watching!' or empty text. Regenerate (rephrasing helps) until each line transcribes.
 - 1 Dec: long video at 2400k came out 136 MB for 7:48; 1350k video + 192k audio = 85 MB and still clean at 1080p. Rule: vbitrate = 95 MB * 8 / seconds - 200k.
+- 2 Dec: twitch clip AV1 sources: concat with -c copy dropped the first segment and concat filter failed on SAR - pre-render each 9:16 segment with setsar=1 and join with the concat filter (mk_alien.sh). Crop height 940 keeps burned stream captions out.
+- 2 Dec: footage, not facts, is the bottleneck for guides: 3 checked ideas (alien rescue, Mile Zero fighter jet, cheats) had no streamer footage in 7 d clip tabs; search streamer tabs by topic earlier in the run.

@@ -2,6 +2,27 @@
 
 Each run: trends with proof, yesterday's experiment result, then one line per slot (format, theme, why) and ONE experiment with its success measure. Mix about 70% exploit / 30% explore. Formats: story, gag, curiosity, series, countdown, hindi-guide, hindi-news.
 
+## 2026-12-02 morning (09:44 IST run, scheduled; Mac online, on AC, 100%)
+Channel: viewCount 25,575 at ~09:50 IST (23,764 at the 1 Dec afternoon run = +1,811 in ~19 h). Subscribers 5 (0.20 per 1,000 views). Not stalled.
+Shorts now: TT-027 real Easter egg 2,605, TT-031 birdwatching 1,727, TT-025 Bugatti 1,373, TT-024 Gary 1,276, TT-034 VC portal 1,244 (~14 h), TT-022 Bigfoot 1,206, TT-029 news 1,205, TT-026 Porsche 1,151, TT-023 SOS 1,134, TT-033 ghost lady 1,112 (~16 h), TT-032 jet 1,034, TT-030 parachute 1,028, TT-028 TMNT 998, TT-021 dog 992. LONG-004 (public since 23:30 IST) 1 view.
+Retention: analytics rows still lag (to ~29 Nov): real Easter egg 85.1%, Bugatti 83.2%, Porsche 82.2%, SOS 95.5%, TMNT 78.4%, dog 67.7%, Bigfoot 63.6%, Gary 54.8%. No rows yet for #10-#14, so yesterday's payoff-first 16 s edits cannot be judged on % viewed yet.
+Yesterday's experiments: payoff-first 16 s guides (#13 ghost 1,112 at ~16 h, #14 VC portal 1,244 at ~14 h) = on the normal guide curve, judge at 24 h. Long video: 1 view in ~10 h (no push yet; judge in 7 days).
+Trends (search.list Shorts since 29-30 Nov, views ~10:00 IST):
+- "Hidden Secrets Found On GTA 6 Part 5" 1.91M (57 s) - numbered secret series is the top format; ours is the same idea.
+- Location how-tos keep winning: Hidden Vice City car 803K, 3 legendary gun locations 387K, secret Ferrari spawn 214K, motorcycle hidden in a tree 108K (30 s), giant anaconda 83K (23 s), fishing easter egg 95K.
+- Michael/Trevor/Franklin nostalgia: houses challenge 2.72M (earlier), 'secret door' 79K.
+News and community (Google News RSS 1-2 d + WebSearch):
+- Alien abduction -> egg dream (VICE 29 Nov, GamesRadar upd. 27 Nov, Into Indie Games 25 Nov) + catsen clip 'THE ALIEN EGGS ARE HATCHING???' 16 h old -> TT-035.
+- Alien rescue (sequel: South Point Airfield south of Hamlet, dream keypad code, milk into the machine, UFO takes the alien, permanent max Health/Stamina/Focus) - gta6info wiki + Into Indie Games agree; GameSpot's 'permanent buffs' guide shows demand. No rescue footage found -> banked idea.
+- Steal a fighter jet at Mile Zero Air Station (BGR 18 Nov + Destructoid: ram the main gate, hangars, P-996 Lazer, instant 5 stars per BGR) -> banked idea, no footage.
+- Cheats: 61 cheats, unlocked after the story, entered on the phone, disable trophies + saving (TweakTown + Mobalytics) -> banked idea, no clean footage (NickEh30's 'IAA Black Site' clip may be a story mission - skipped).
+- Real news not built: new first-person glitch found <24 h after patch 1.003 (IGN, Eurogamer, Kotaku, Indy100), PC-port DMCA takedown (XDA), Ironman race in GTA 6 (PC Gamer), first nonlethal run (Polygon). Skipped: Killer Karen (violence), endings/plot explainers (spoilers).
+Twitch scouted: GTA VI 24 h (~75 clips) + 7 d, Clips tabs of vinesauce, cohhcarnage, nickeh30, catsen, ohnepixel, typicalgamer, samwitch, aryssa614, lirik, dansgaming, loserfruit, joe_bartolozzi. Dropped: Cohh 'Florida Man' (gunshot, blood), NickEh30 'ISS' (IAA Black Site, maybe story; ends wasted), DansGaming 'Free Willy' orca release with Rosebud (no mission facts, maybe story), SnapsCube radio, EpicVoyages binoculars, 1DJDITTO (not gameplay), Samwitch fighter-jet chase (follow-up to #12 only).
+Today:
+- TT-035 GUIDE (UFO/aliens) "GTA 6 Secret #15: get abducted and dream of alien eggs 👽" - 17:30 IST 2 Dec (12:00 UTC) - https://youtu.be/CCxaUptXf9Q. 16.4 s, 1080x1920 60 fps, game-only 9:16 crops (catsen eggs + UFO, Vinesauce woods), frame 1 = Lucia among bursting alien eggs, ends on an egg burst -> loops into frame 1; question chip 'Found it yet?'.
+- 19:30 left EMPTY: no second topic had footage + two-source facts (bank empty). Afternoon run fills 21:30 / 23:30 / 05:30.
+Experiment: does a sequel-to-a-known-secret hook (abduction -> dream) beat brand-new secrets? Success = 1,500+ views at 24 h and 80%+ viewed.
+
 ## 2026-12-01 afternoon (14:43 IST run, scheduled; Mac online, 79% battery, unplugged) - LONG-VIDEO DAY
 Channel: viewCount 23,764 at ~14:45 IST (19,707 at the morning run). The jump is mostly the channel counter catching up: the per-video counts moved ~+300 since the morning (guides 15,021 -> 15,309). Subscribers 5 (0.21 per 1,000 views). Not stalled.
 Shorts now: TT-027 real Easter egg 2,588 (37 likes, still the best), TT-031 birdwatching 1,520 (~23 h), TT-025 Bugatti 1,371, TT-024 Gary 1,270, TT-022 Bigfoot 1,206, TT-029 news 1,177, TT-026 Porsche 1,151, TT-023 SOS 1,131, TT-030 parachute 1,026 (~25 h), TT-021 dog 991, TT-032 jet 967 (~9.5 h), TT-028 TMNT 911. TT-033 ghost (17:30) and TT-034 VC portal (19:30) processed, private + publishAt.
