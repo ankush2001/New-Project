@@ -39,3 +39,5 @@
 - 1 Dec: long video at 2400k came out 136 MB for 7:48; 1350k video + 192k audio = 85 MB and still clean at 1080p. Rule: vbitrate = 95 MB * 8 / seconds - 200k.
 - 2 Dec: twitch clip AV1 sources: concat with -c copy dropped the first segment and concat filter failed on SAR - pre-render each 9:16 segment with setsar=1 and join with the concat filter (mk_alien.sh). Crop height 940 keeps burned stream captions out.
 - 2 Dec: footage, not facts, is the bottleneck for guides: 3 checked ideas (alien rescue, Mile Zero fighter jet, cheats) had no streamer footage in 7 d clip tabs; search streamer tabs by topic earlier in the run.
+- 4 Dec: check every second of a 'rescue' clip at full size before using it - the polar bear clip hid a mauling (bear on a man inside the truck) that the 1 fps sheet made look like a tarp. Payoff-first cut to 13.1 s by dropping those seconds; loop = last shot ends where the first starts.
+- 4 Dec: Ankush capped uploads at 2 per IST day (usage). Mac git push of media branches can fail with 'unexpected disconnect' - retry with git -c http.version=HTTP/1.1.

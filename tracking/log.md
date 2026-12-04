@@ -348,3 +348,19 @@ Learn: channel Shorts median (>24 h old) = 35 views; 3x = 105. Above it: TT-001 
 - 19:30 IST slot empty: nothing else passed (no footage for the checked ideas; bank empty).
 - Instagram: no InstagramBusinessCLIAPI connection - skipped.
 - Quota day (reset 13:30 IST 1 Dec): 1 upload this run (2 total incl. LONG-004), 2 search.list, 1 playlist insert, 3 comments, small reads.
+
+## Run 2026-12-02 ~14:45 IST (AFTERNOON) - backfilled 4 Dec: that run uploaded but never pushed tracking
+- Found on the channel: TT-036 NEWS "GTA 6 just got a $25,000 palm tree hunt 🌴" public 2026-12-02T14:00Z = 19:30 IST - https://youtu.be/7a0A2zqs-30 (18 s, CohhCarnage, media-20261202/NEWS-palm.mp4) and TT-037 GUIDE "GTA 6 Secret #16: the cow dream that makes you stronger 🐄" public 2026-12-03T00:00Z = 05:30 IST - https://youtu.be/0amnl9LdSKc (17 s, Aryssa614, media-20261202/GUIDE-cow.mp4). Build files: Mac ~/faceless-shorts/clips20261202b.
+- No runs logged on 3 Dec (morning + afternoon) or 4 Dec morning.
+
+## Run 2026-12-04 15:22 IST (scheduled, AFTERNOON; Mac online, 99% battery, unplugged)
+- NEW RULE (Ankush, in the task prompt 4 Dec): max 2 uploads per IST day across both runs (usage is too high). Keep runs lean.
+- Channel viewCount 30,352 at ~15:25 IST (25,575 at the 2 Dec morning run = +4,777 in ~2.2 days). Subscribers 5. Per video: TT-027 2,621, TT-031 1,763, TT-025 1,377, TT-024 1,374, TT-034 1,263, TT-029 1,212, TT-022 1,206, TT-033 1,178, TT-026 1,158, TT-023 1,141, TT-030 1,045, TT-032 1,039, TT-021 992, TT-028 991, TT-036 palm 964, TT-037 cow 925, TT-035 alien 628, LONG-004 1, TT-020 13.
+- Uploaded 1 guide, private + publishAt, verified in the response:
+  - TT-038 GUIDE "GTA 6 Secret #17: free the polar bear locked in a truck 🐻‍❄️" publishAt 2026-12-04T16:00:00Z = 21:30 IST - https://youtu.be/riTlx2oCHc4 (13.1 s, 1080x1920 60 fps, HasanAbi https://www.twitch.tv/hasanabi/clip/TsundereSpeedyHareResidentSleeper-NVBoCCJtkUVbgTLV, media-20261204/GUIDE-bear.mp4). Game-only crop 440x782+790+100 (no facecam, donation bar or burned subtitles). Source 4.5-15.3 s cut: the bear is on top of a man in the truck there.
+- Playlist PLfnpr5tx7Dbs: added riTlx2oCHc4 (position 16).
+- First comments (one each, channel account): CCxaUptXf9Q UgzV8W5gWdNidWkZ1aN4AaABAg, 0amnl9LdSKc UgyDqlUFZ0-jFPv7kzp4AaABAg, 7a0A2zqs-30 UgxRhqxl5W4zM9UtSc94AaABAg - pin in Studio.
+- Second slot (05:30 IST) left EMPTY: nothing else passed (Loserfruit chimp clips = side-mission cutscene with a fight; Flats 'when pigs fly' = shooting; Loserfruit houses = body framing; bank clips older than 72 h).
+- Mac git push of media-20261204 failed twice ('unexpected disconnect'); worked with -c http.version=HTTP/1.1.
+- Instagram: no InstagramBusinessCLIAPI connection - skipped.
+- Quota day (reset 13:30 IST 4 Dec): 1 upload, 2 search.list, 3 comments, 1 playlist insert, small reads (~2,000 units).

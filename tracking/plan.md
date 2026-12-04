@@ -2,6 +2,19 @@
 
 Each run: trends with proof, yesterday's experiment result, then one line per slot (format, theme, why) and ONE experiment with its success measure. Mix about 70% exploit / 30% explore. Formats: story, gag, curiosity, series, countdown, hindi-guide, hindi-news.
 
+## 2026-12-04 afternoon (15:22 IST run, scheduled; Mac online, 99% battery)
+NEW RULE (Ankush, 4 Dec): max 2 uploads per IST day across both runs, to cut usage. So: morning run = research + build + bank (upload only if the afternoon run would have nothing); afternoon run = schedule the best 1-2 (21:30 IST and 05:30 IST, the two best US slots so far). Keep runs lean (2 search.list, few screenshots).
+Channel: viewCount 30,352 (+4,777 since 25,575 on 2 Dec morning; ~2,200/day). Subscribers 5 (0.16 per 1,000 views - still the bottleneck). Not stalled. Runs on 2 Dec afternoon (palm news + cow #16, untracked), 3 Dec and 4 Dec morning left no tracking.
+Shorts (24 h+): guide median ~1,160; best TT-027 real Easter egg 2,621, TT-031 birdwatching 1,763. Newest: palm news 964, cow #16 925 (~34 h), alien #15 628 (~46 h, below the guide curve - the sequel hook did NOT beat new secrets; experiment failed).
+Trends (search.list Shorts since 1 Dec, views 4 Dec):
+- '4 Secret Legendary Weapon Locations in GTA 6' 4.0M (85 s), '5 Secret Legendary Locations' 1.15M, 'Find This Hidden American Flag Easter Egg' 1.25M (27 s), 'GTA 6 Has a SECRET Monster Truck!' 817K (29 s), '4 Creepy Underwater Secrets' 789K, 'Favorite Hidden Controls' 785K (11 s), 'Rarest Watches' 669K (16 s), 'Hidden Secrets Found Part 6' 498K. Numbered lists (3-6 secrets) and locations of rare items win now.
+- Google News (RSS 1-2 d): Giant Crab easter egg guide (Mobalytics), GTA 3's iconic car returns as a trophy (IGN), Hyde Island SAW quest (VICE), Tenebrae Lux secret ending (Kotaku - spoiler, skip), first patch 1.003 fixes (Mashable, Press Start), Take-Two DMCA wave vs PC ports (TechPowerUp). Polar bear event is a culture-war topic (IBTimes UK: 3.1M-view X clip) -> TT-038.
+Today:
+- TT-038 GUIDE (animals) "GTA 6 Secret #17: free the polar bear locked in a truck" - 21:30 IST 4 Dec - https://youtu.be/riTlx2oCHc4. 13.1 s (our shortest guide), frame 1 = the bear among protesters, loops.
+- 05:30 slot empty: no second topic with clean footage.
+Experiment: shortest guide yet (13.1 s) with a viral-news topic. Success = 1,500+ views at 24 h and 80%+ viewed.
+Next idea to try: a numbered countdown Short ('3 GTA 6 secrets ...') built from our own guide clips - matches the top trend shape and needs no new footage.
+
 ## 2026-12-02 morning (09:44 IST run, scheduled; Mac online, on AC, 100%)
 Channel: viewCount 25,575 at ~09:50 IST (23,764 at the 1 Dec afternoon run = +1,811 in ~19 h). Subscribers 5 (0.20 per 1,000 views). Not stalled.
 Shorts now: TT-027 real Easter egg 2,605, TT-031 birdwatching 1,727, TT-025 Bugatti 1,373, TT-024 Gary 1,276, TT-034 VC portal 1,244 (~14 h), TT-022 Bigfoot 1,206, TT-029 news 1,205, TT-026 Porsche 1,151, TT-023 SOS 1,134, TT-033 ghost lady 1,112 (~16 h), TT-032 jet 1,034, TT-030 parachute 1,028, TT-028 TMNT 998, TT-021 dog 992. LONG-004 (public since 23:30 IST) 1 view.
