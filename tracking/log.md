@@ -371,3 +371,11 @@ Learn: channel Shorts median (>24 h old) = 35 views; 3x = 105. Above it: TT-001 
 - First comment (channel account): riTlx2oCHc4 UgwaCFBjWU98OpMfROZ4AaABAg - pin in Studio.
 - Instagram: no InstagramBusinessCLIAPI connection - skipped.
 - Quota day (reset 13:30 IST 4 Dec): 0 uploads this run, 2 search.list, 1 comment, small reads.
+
+## Run 2026-12-05 14:43 IST (scheduled, AFTERNOON; Mac online but on battery: 21% at start, 15% by the end - unplugged)
+- Channel viewCount 31,164 at ~14:45 IST (31,013 at the morning run, 30,352 at the 4 Dec afternoon run = +812 in ~24 h). Subscribers 5. TT-038 polar bear #17: 103 views at ~17 h (first push never came). TT-027 2,621, TT-031 1,774, TT-034 1,265, TT-033 1,210, TT-032 1,039, TT-030 1,054, TT-037 1,028, TT-036 1,004, TT-035 652, LONG-004 2.
+- Uploaded 1 NEWS Short, private + publishAt, verified in the response:
+  - TT-039 NEWS "GTA 6 just turned its club radio into an album 🎧" publishAt 2026-12-05T16:00:00Z = 21:30 IST - https://youtu.be/1cIImOo8rlQ (16.0 s, 1080x1920 60 fps; club = Joe_Bartolozzi https://www.twitch.tv/joe_bartolozzi/clip/VivaciousElatedCurryGivePLZ-mMtpB5jI0QNE4Z66 wide shots over a blurred fill, drive = Stormfall33 https://www.twitch.tv/stormfall33/clip/IgnorantTrustworthyDiscGivePLZ-2kT6malL2D_k1VEi 1-6 s (cut before the car hits a pedestrian at ~6.5 s); streamer audio muted (in-game songs), music.py bed; media-20261205/NEWS-dreamin.mp4). Build: Mac ~/faceless-shorts/clips20261205b (mk_album.sh, mk_album2.sh, narr_news_dreamin.json).
+- Not added to the playlist (news). No first comments due (nothing went public since the morning run). Instagram: no InstagramBusinessCLIAPI connection - skipped.
+- 05:30 IST slot left EMPTY: no guide footage passed (see plan.md). 2-uploads-per-IST-day cap from 4 Dec respected (1 today).
+- Quota day (reset 13:30 IST 5 Dec): 1 upload, 2 search.list, small reads (~1,900 units).

@@ -44,3 +44,5 @@
 
 - 2026-12-05 morning: the 13.1 s polar-bear guide (culture-war news topic, HasanAbi) got 85 views in ~15 h vs ~1,000 for every earlier guide - the first push did not come. Keep guides on neutral secrets; the GTA VI Twitch clip pool is drying up (24 h page ~45 clips), so footage, not facts, is now the bottleneck.
 - Payoff-first + loop still holds the best % viewed (VC portal 86.9%, Thrax 83.1%).
+- 2026-12-05 afternoon: the GTA VI clip pool is now thin (7 d page 161 clips, nothing named a fresh secret; 20 clips opened, 0 guide footage). When no guide footage exists, an official-news Short (2 outlets + Rockstar Newswire) over generic club/drive footage keeps the daily upload going.
+- 2026-12-05: zsh reads $V[v] as an array subscript - write ${V}[v] in ffmpeg filter strings. 16:9 club shots over a blurred 9:16 fill keep performers tiny (no body framing) where a 9:16 crop would zoom in on them.

@@ -2,6 +2,22 @@
 
 Each run: trends with proof, yesterday's experiment result, then one line per slot (format, theme, why) and ONE experiment with its success measure. Mix about 70% exploit / 30% explore. Formats: story, gag, curiosity, series, countdown, hindi-guide, hindi-news.
 
+## 2026-12-05 afternoon (14:43 IST run, scheduled; Mac online, battery 21% -> 15%, unplugged)
+Channel: viewCount 31,164 (+812 in ~24 h, +151 since the morning run). Subscribers 5 (0.16 per 1,000 views). Stall rule not met, but the trend is down: ~800/day vs ~2,200/day on 2-4 Dec. TT-038 polar bear #17 = 103 views at ~17 h -> experiment FAILED (13 s viral-news guide got no first push).
+Retention (analytics to ~3 Dec): VC portal #14 86.9%, Thrax 83.1%, Porsche 82.3%, birds 75.8%, ghost 71.1%, cow 68.9%, parachute 69.3%, Gary 56.4%. Traffic 28 Nov-5 Dec: SHORTS 16,593, YT_SEARCH 1,089 (2nd source), RELATED_VIDEO 10, PLAYLIST 5 (long video + playlist still not feeding).
+Trends (search.list Shorts since 2 Dec, views 5 Dec):
+- 'Find This Hidden American Flag Easter Egg' 2.23M (27 s) + copies 58K; 'SECRET Monster Truck' 874K; 'Someone is stalking us' 467K; 'Secret Final Boss' 317K (21 s); 'Hidden $130K Treasure' 253K; 'go to HELL secret boss' 220K.
+- Exploding whale demand proven: 'GTA 6's Exploding Whale Has a Surprise Inside' 102K (11 s), Hungarian copy 76K (28 s). Mushroom permanent stamina 103K (drugs - skip). Red Hulk secret ending 80K (side mission ending - check spoilers).
+News and community (Google News RSS 1-2 d + WebSearch):
+- REAL NEWS: Vice City Dreamin' album, CircoLoco Records Radio songs, streaming March 2027 (Rockstar Newswire 4 Dec; Polygon; Console & PC Gaming) -> TT-039.
+- How-to demand: Fortune Teller who knows your secrets (GameSpot), Black Cat + Pet Cemetery mystery (GameSpot), Gang Panther unique animal (VGC), Giant Crab mission (VGC), Kraken easter egg (Dexerto wiki, xboxplay, noobfeed), Frampton Islands bunker code (VGC), Jason's Ganado car + garage free (Mobalytics), Illegal Operations locations (Insider Gaming), all gold vehicles (GameSpot). No streamer footage for any of them.
+- Skipped: PC-release 'confirmed' headlines (PCMag via a DMCA complaint; IBTimes/Techloy say unconfirmed - rumour, not news), endings guides (spoilers), DC crime spree (real crime).
+Twitch scouted: GTA VI 24 h (64 clips) + 7 d (161), Clips tabs of cohhcarnage, dansgaming, stormfall33, missmikkaa. Opened 20 clips in clips20261205b, all dropped: Loserfruit 'premonition' (Lucia with baby Tomas, story), Fuzhpuzy Simpsons TV (sexual cartoon), MissMikkaa 'actual easter egg' (TV-tower egg = our #9 topic), Moosebrother Mile Zero (soldiers shoot, wasted, no jet), DarkViperAU 'Obama' (dark photo, political), Swagg 'immortal' (sniping a person), Jill (body framing), Cohh bike (dark crash), MissMikkaa 'Good kitty' (white tiger in a heist mission, failed), Stormfall 'mysteries' (body framing, mission), lizard/bomb/friend (other games), Dans 'thief trap' (Thief), Lilypichu (VTuber).
+Today:
+- TT-039 NEWS (music) "GTA 6 just turned its club radio into an album 🎧" - 21:30 IST 5 Dec (16:00 UTC) - https://youtu.be/1cIImOo8rlQ. 16 s: club wide shots (Joe_Bartolozzi, 16:9 over blurred fill, performers tiny) -> Vice City drive (Stormfall33) -> crowd -> stage beams loop back to frame 1; original synth bed, streamer audio muted.
+- 05:30 IST left EMPTY: no guide topic had footage. Next run: look for whale / kraken / gang panther / fortune teller footage first (search streamer Clips tabs for 'whale', 'beach', 'squid', 'panther', 'fortune').
+Experiment: official music news #2 (TT-029 Billboard No.1 got 1,210). Success = 800+ views at 24 h and 70%+ viewed (16 s, loop).
+
 ## 2026-12-05 morning (09:43 IST run fired late at 12:44 IST; treated as the MORNING run because the 14:43 run is the afternoon run; Mac online)
 Channel: viewCount 31,013 at ~12:45 IST (30,352 at the 4 Dec 15:25 run = +661 in ~21 h - slowest day so far). Subscribers 5 (0.16 per 1,000 views). Stall rule not met (cow #16 1,028, palm 1,004), but WARNING: TT-038 polar bear #17 has only 85 views ~15 h after going public (every earlier guide had ~1,000 within hours). The first push did not come. Judge at 24 h in the afternoon run.
 Retention (analytics to ~3 Dec): VC portal #14 86.9% (payoff-first works), Thrax 83.1%, ghost #13 71.1%, cow #16 68.9%, birds #11 75.8%, Gary 56.4%. Real Easter egg 108% (loops). Payoff-first + loop still the best edit.
