@@ -364,3 +364,10 @@ Learn: channel Shorts median (>24 h old) = 35 views; 3x = 105. Above it: TT-001 
 - Mac git push of media-20261204 failed twice ('unexpected disconnect'); worked with -c http.version=HTTP/1.1.
 - Instagram: no InstagramBusinessCLIAPI connection - skipped.
 - Quota day (reset 13:30 IST 4 Dec): 1 upload, 2 search.list, 3 comments, 1 playlist insert, small reads (~2,000 units).
+
+## Run 2026-12-05 12:44 IST (scheduled 09:43 MORNING run, fired ~3 h late; Mac online)
+- Channel viewCount 31,013 at ~12:45 IST (30,352 at the 4 Dec afternoon run = +661 in ~21 h). Subscribers 5. Per video: TT-027 2,621, TT-031 1,772, TT-034 1,265, TT-033 1,206, TT-037 cow 1,028, TT-036 palm 1,004, TT-035 alien 652, TT-038 polar bear 85 (~15 h public - far below the guide curve), LONG-004 2.
+- No Short uploaded: nothing passed (10 Twitch clips downloaded and checked in ~/faceless-shorts/clips20261205, see plan.md) and the bank is empty. 17:30 / 19:30 IST slots empty.
+- First comment (channel account): riTlx2oCHc4 UgwaCFBjWU98OpMfROZ4AaABAg - pin in Studio.
+- Instagram: no InstagramBusinessCLIAPI connection - skipped.
+- Quota day (reset 13:30 IST 4 Dec): 0 uploads this run, 2 search.list, 1 comment, small reads.

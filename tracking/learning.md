@@ -41,3 +41,6 @@
 - 2 Dec: footage, not facts, is the bottleneck for guides: 3 checked ideas (alien rescue, Mile Zero fighter jet, cheats) had no streamer footage in 7 d clip tabs; search streamer tabs by topic earlier in the run.
 - 4 Dec: check every second of a 'rescue' clip at full size before using it - the polar bear clip hid a mauling (bear on a man inside the truck) that the 1 fps sheet made look like a tarp. Payoff-first cut to 13.1 s by dropping those seconds; loop = last shot ends where the first starts.
 - 4 Dec: Ankush capped uploads at 2 per IST day (usage). Mac git push of media branches can fail with 'unexpected disconnect' - retry with git -c http.version=HTTP/1.1.
+
+- 2026-12-05 morning: the 13.1 s polar-bear guide (culture-war news topic, HasanAbi) got 85 views in ~15 h vs ~1,000 for every earlier guide - the first push did not come. Keep guides on neutral secrets; the GTA VI Twitch clip pool is drying up (24 h page ~45 clips), so footage, not facts, is now the bottleneck.
+- Payoff-first + loop still holds the best % viewed (VC portal 86.9%, Thrax 83.1%).
