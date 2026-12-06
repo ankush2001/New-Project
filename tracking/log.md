@@ -379,3 +379,13 @@ Learn: channel Shorts median (>24 h old) = 35 views; 3x = 105. Above it: TT-001 
 - Not added to the playlist (news). No first comments due (nothing went public since the morning run). Instagram: no InstagramBusinessCLIAPI connection - skipped.
 - 05:30 IST slot left EMPTY: no guide footage passed (see plan.md). 2-uploads-per-IST-day cap from 4 Dec respected (1 today).
 - Quota day (reset 13:30 IST 5 Dec): 1 upload, 2 search.list, small reads (~1,900 units).
+
+## Run 2026-12-06 14:43 IST (scheduled, AFTERNOON, Sunday; Mac online)
+- No 6 Dec morning run found (nothing uploaded, nothing tracked).
+- Channel viewCount 32,630 at ~14:45 IST (31,164 at the 5 Dec afternoon run = +1,466 in ~24 h). Subscribers 5. TT-027 2,621, TT-031 1,776, TT-034 1,265, TT-033 1,230, TT-039 1,074, TT-032 1,040, TT-037 1,034, TT-036 1,006, TT-035 652, TT-038 386, LONG-004 2.
+- Uploaded 1 NEWS Short, private + publishAt, verified in the response:
+  - TT-040 NEWS "GTA 6 just lost its 'best game ever' crown 👑" publishAt 2026-12-06T16:00:00Z = 21:30 IST - https://youtu.be/gZMGlAkuNJU (15.2 s, 1080x1920 60 fps; Elina https://www.twitch.tv/elina/clip/MistyRoughCakeDoubleRainbow-AUab6eeZNZPbwdmv 0.3-4.5 + 13-17.4 s, game-only crop 506x900+690+50 (no facecam, chat or burned subtitles); erobb221 https://www.twitch.tv/erobb221/clip/SlickDistinctMooseDAESuppy-dqshqNvGgpyqIjt- 3.8-8 + 9-11.4 s, crop 607x1080+660+0; streamer audio muted, music.py bed seed 11; media-20261206/NEWS-meta.mp4). Build: Mac ~/faceless-shorts/clips20261206 (mk_meta.sh, narr_news_meta.json). Narration checked with chk.py + transcribe.py.
+- Not added to the playlist (news). First comment (channel account): 1cIImOo8rlQ (TT-039) UgyxdqljpfJtO99J3N14AaABAg - pin in Studio.
+- Instagram: no InstagramBusinessCLIAPI connection - skipped.
+- 05:30 IST slot left EMPTY (no guide footage; bank empty). Weekly long video skipped (see plan.md).
+- Quota day (reset 13:30 IST 6 Dec): 1 upload, 2 search.list, 1 comment, small reads (~1,850 units).

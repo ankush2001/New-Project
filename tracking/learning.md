@@ -46,3 +46,5 @@
 - Payoff-first + loop still holds the best % viewed (VC portal 86.9%, Thrax 83.1%).
 - 2026-12-05 afternoon: the GTA VI clip pool is now thin (7 d page 161 clips, nothing named a fresh secret; 20 clips opened, 0 guide footage). When no guide footage exists, an official-news Short (2 outlets + Rockstar Newswire) over generic club/drive footage keeps the daily upload going.
 - 2026-12-05: zsh reads $V[v] as an array subscript - write ${V}[v] in ffmpeg filter strings. 16:9 club shots over a blurred 9:16 fill keep performers tiny (no body framing) where a 9:16 crop would zoom in on them.
+- 2026-12-06: news Shorts are now 3 for 3 at guide level (1,212 / 1,006 / 1,074) while guide footage has dried up; on no-footage days a 15 s official/ranking news Short over clean 9:16 driving crops keeps the daily upload going. Check Elina-style big facecams: a 506x900 crop between chat and facecam still upscales cleanly.
+- 2026-12-06: the weekly long video gets no traffic (LONG-004: 2 views, PLAYLIST+RELATED 15/week) - skipped the rebuild; a '#1-#N' long only makes sense with 8+ new secrets.
