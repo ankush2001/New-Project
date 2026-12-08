@@ -48,3 +48,6 @@
 - 2026-12-05: zsh reads $V[v] as an array subscript - write ${V}[v] in ffmpeg filter strings. 16:9 club shots over a blurred 9:16 fill keep performers tiny (no body framing) where a 9:16 crop would zoom in on them.
 - 2026-12-06: news Shorts are now 3 for 3 at guide level (1,212 / 1,006 / 1,074) while guide footage has dried up; on no-footage days a 15 s official/ranking news Short over clean 9:16 driving crops keeps the daily upload going. Check Elina-style big facecams: a 506x900 crop between chat and facecam still upscales cleanly.
 - 2026-12-06: the weekly long video gets no traffic (LONG-004: 2 views, PLAYLIST+RELATED 15/week) - skipped the rebuild; a '#1-#N' long only makes sense with 8+ new secrets.
+
+- 2026-12-08: official patch notes = a same-day news Short over clean driving crops (drawbridge jump as frame 1, last shot = the approach -> seamless loop). Fanfan-style emotional facecam works as a small inset over a game-only crop; keep captions at cap_y 0.60 when the subject (a small dog) sits in the lower third.
+- 2026-12-08: chip text with an emoji renders as a box (font has no emoji) - keep emojis out of chips.

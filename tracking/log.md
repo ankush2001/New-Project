@@ -389,3 +389,15 @@ Learn: channel Shorts median (>24 h old) = 35 views; 3x = 105. Above it: TT-001 
 - Instagram: no InstagramBusinessCLIAPI connection - skipped.
 - 05:30 IST slot left EMPTY (no guide footage; bank empty). Weekly long video skipped (see plan.md).
 - Quota day (reset 13:30 IST 6 Dec): 1 upload, 2 search.list, 1 comment, small reads (~1,850 units).
+
+## Run 2026-12-08 ~18:27 IST (scheduled 14:43 AFTERNOON run, fired late; Mac online, battery 54%, unplugged)
+- No runs found for 7 Dec (morning or afternoon) or the 8 Dec morning: nothing scheduled on 7 Dec.
+- Channel viewCount 34,159 at ~18:30 IST (32,630 at the 6 Dec afternoon run = +1,529 in ~2 days). Subscribers 5. TT-027 2,625, TT-031 1,778, TT-024 1,491, TT-025 1,380, TT-040 1,265, TT-034 1,265, TT-033 1,254, TT-029 1,212, TT-039 1,112, TT-037 1,035, TT-036 1,016, TT-038 435, LONG-004 2.
+- Uploaded 2 Shorts, private + publishAt, verified in the responses (both private, publishAt set; TT-041 processed):
+  - TT-041 NEWS "GTA 6 just got a new update that fixes stuck missions 🔧" publishAt 2026-12-08T16:00:00Z = 21:30 IST - https://youtu.be/_7Iu_DVdO3U (16.1 s, 1080x1920 60 fps; Stormfall33 https://www.twitch.tv/stormfall33/clip/FrigidEnthusiasticMartenArgieB8-t5A4xf-zomSMruhQ 3-6.8 + 0-3 s, crop 461x820+730+60 (no letterbox, burned subtitles, chat or facecam); Maximilian_DOOD https://www.twitch.tv/maximilian_dood/clip/HorribleCoweringSageSuperVinlin-Klit_lasjZ1GIkv0 1-5.5 s, crop 607x1080+656+0; MissMikkaa https://www.twitch.tv/missmikkaa/clip/SparklingRockyWitchLitty-Xb2SKauFEAFKDMQ- 3.5-8.3 s (before the cops draw guns), crop 529x940+640+0; streamer audio muted, music.py bed; media-20261208/NEWS-patch.mp4). Build: Mac ~/faceless-shorts/clips20261208 (mk_patch.sh, mk_patch2.sh, narr_news_patch.json).
+  - TT-042 GUIDE #18 "GTA 6 Secret #18: how to pet the dogs 🐶" publishAt 2026-12-09T00:00:00Z = 05:30 IST - https://youtu.be/A8NjpdBTw84 (17.7 s, 1080x1920 60 fps; fanfan https://www.twitch.tv/fanfan/clip/TiredDullCardPraiseIt-o5DhvrdNxoF9zwnv keep 3-6, 0.3-3, 6-12.5, 15-20.5; game crop 607x1080+520+0 + facecam inset 330x380+15+200; media-20261208/GUIDE-dog.mp4). Build: mk_dog.sh, narr_guide_dog.json. Girl streamer.
+- Playlist PLfnpr5tx7Dbs: added A8NjpdBTw84 (position 17).
+- First comment (channel account): gZMGlAkuNJU (TT-040) Ugw4QB_dgDvYCkHarKh4AaABAg - pin in Studio.
+- Instagram: no InstagramBusinessCLIAPI connection - skipped.
+- Deleted media-20261204 (TT-038 processed long ago). Kept media-20261205/06/08, media-20261123b, media-voicetest-20261123.
+- Quota day (reset 13:30 IST 8 Dec): 2 uploads, 2 search.list, 1 comment, 1 playlist insert, small reads (~3,500 units).
