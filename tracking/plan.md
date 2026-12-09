@@ -2,6 +2,25 @@
 
 Each run: trends with proof, yesterday's experiment result, then one line per slot (format, theme, why) and ONE experiment with its success measure. Mix about 70% exploit / 30% explore. Formats: story, gag, curiosity, series, countdown, hindi-guide, hindi-news.
 
+## 2026-12-09 morning (09:43 IST run, fired ~12:48 IST; Mac online) - run as the MORNING run (it is the 09:43 firing), 1 upload under the 4 Dec 2-per-IST-day cap (05:30 TT-042 already counts for 9 Dec)
+Channel: viewCount 35,502 at ~12:50 IST (34,159 at the 8 Dec afternoon run ~18:30 IST = +1,343 in ~18 h - faster than 6-8 Dec's ~765/day). Subscribers 5 (0.14 per 1,000 views). Not stalled.
+Shorts now: TT-027 Easter egg 2,625, TT-031 birds 1,779, TT-041 patch news 1,298 (~15 h), TT-040 Metacritic news 1,269, TT-039 album news 1,112, TT-042 pet the dogs 1,103 (~7 h), TT-037 cow 1,036, TT-036 palm 1,020, TT-035 alien 651, TT-038 polar bear 441.
+Yesterday's experiments: TT-041 patch news (success = news at guide level) 1,298 at ~15 h -> SUCCESS (news now 5 for 5 at ~1,000-1,300). TT-042 dog guide (success = 1,500+ at 24 h, 75%+ viewed) 1,103 at ~7 h -> on track, judge at 24 h in the afternoon run.
+Retention (analytics 2-9 Dec): Metacritic news 79.7% (best news so far: ranking hook + loop), polar bear 92.2%, cow 69.2%, album news 62.2%; loops still >100% (alien 153%, palm 122%).
+Trends (1 search.list 'gta 6 secret' since 6 Dec): 'Hidden Secrets Part 8' (numbered series), '5 Secrets & Easter Eggs You Didn't Know', '3 Secret Bulletproof Cars You Missed', 'Hidden Cave Beneath the Map', 'Red Hulk Easter Egg', 'SECRET cutscenes if you fail the prologue', 'Sunken Treasure Ship', 'HIDDEN Lucia outfit 99% miss'. Lists + 'you missed' shapes keep leading.
+News and community (Google News RSS 1-2 d):
+- REAL NEWS (8 Dec): GTA 6 streams on select Samsung smart TVs (2021+) via the Xbox app / Xbox Cloud Gaming, no console; Bluetooth controller; own the game; GTA 5 + RDR2 also added. Xbox Wire https://news.xbox.com/en-us/2026/12/08/grand-theft-auto-6-xbox-cloud-samsung-tvs-gta/ + Samsung Newsroom + The Verge, IGN, CNET, Kotaku, Windows Central, PCMag headlines; SamMobile (Oct) on 2020 TVs losing support backs the 2021+ line. Left out: free-with-ads / pay-as-you-go details (official page only). -> TT-043.
+- 'Gliding Man' alien/abduction conspiracy (IGN, GAMINGbible 'two days hunting', Gfinity clues) - mystery hook for a community Short once footage exists.
+- Rita the Psychic fortune teller (VICE how-to) + GameSpot fortune teller (4-5 Dec) = 2 sources now for the fortune-teller guide idea; needs footage.
+- Radio message mystery continues (Polygon 'biggest secret yet', EW, NME, GameSpot 'Rhythm of the Night') - still no agreed answer.
+- Bulletproof cars (Polygon how-to + 944K '3 Secret Bulletproof Cars' Short) and 'how to unlock hurricanes' (Rock Paper Shotgun) = search demand; need footage + a 2nd source.
+- Skipped: 'GTA 6 Online' cost/launch (rumour), PC release (unconfirmed), Diddy mission story (VICE; story + controversy), satanic ritual egg (violence).
+Twitch scouted: GTA VI 24 h (16 shown). Downloaded 4 in clips20261209. Dropped: andersonjph PS5-controller DoorDash (dark indoor, likely story cutscene), Joe_Bartolozzi new car (NPC lying on the ground at 9-12 s), muvaellaivy after 6 s (body framing).
+Today:
+- TT-043 NEWS "GTA 6 just came to Samsung TVs - no console needed 📺" - 21:30 IST 9 Dec (16:00 UTC) - https://youtu.be/e6Z9U3L98bg. 15.8 s: MissMikkaa jet over turquoise water (frame 1) -> jet takeoff (2021+ line) -> muvaellaivy rain drive (controller line) -> jet roll that runs into frame 1 (seamless loop). Streamer audio muted, music.py bed seed 31, cap_y 0.80 (captions under the jet).
+- 05:30 IST 10 Dec left for the afternoon run (cap: 2 per IST day - TT-042 05:30 + TT-043 21:30 = 2 for 9 Dec).
+Experiment: 'you can now play it on X' access news with a non-gamer hook (TV, no console). Success = 1,300+ at 24 h (beats TT-041) and 75%+ viewed.
+
 ## 2026-12-08 afternoon (14:43 IST run, fired ~18:27 IST; Mac online, on battery 54%) - no 7 Dec runs and no 8 Dec morning run happened
 Channel: viewCount 34,159 at ~18:30 IST (32,630 at the 6 Dec afternoon run = +1,529 in ~2 days, ~765/day - slowing). Subscribers 5 (0.15 per 1,000 views). Not stalled (TT-040 1,265 at ~45 h). Nothing was published on 7 Dec (no runs).
 Shorts now: TT-027 Easter egg 2,625, TT-031 birds 1,778, TT-024 gator 1,491, TT-025 Bugatti 1,380, TT-040 Metacritic news 1,265, TT-034 VC portal 1,265, TT-033 ghost 1,254, TT-029 music news 1,212, TT-022 Bigfoot 1,208, TT-039 album news 1,112, TT-037 cow 1,035, TT-036 palm 1,016, TT-038 polar bear 435, LONG-004 2.

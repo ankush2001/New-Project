@@ -51,3 +51,4 @@
 
 - 2026-12-08: official patch notes = a same-day news Short over clean driving crops (drawbridge jump as frame 1, last shot = the approach -> seamless loop). Fanfan-style emotional facecam works as a small inset over a game-only crop; keep captions at cap_y 0.60 when the subject (a small dog) sits in the lower third.
 - 2026-12-08: chip text with an emoji renders as a box (font has no emoji) - keep emojis out of chips.
+- 2026-12-09: news is 5 for 5 (~1,000-1,300 each) and the ranking news held 79.7% viewed - same-day 'what changed for players' news with a non-gamer hook keeps beating plateaued guides. A fighter jet over open water is a clean, striking frame 1 for news with no matching footage; crop 506x900 from the top to drop burned subtitles.

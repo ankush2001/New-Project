@@ -401,3 +401,13 @@ Learn: channel Shorts median (>24 h old) = 35 views; 3x = 105. Above it: TT-001 
 - Instagram: no InstagramBusinessCLIAPI connection - skipped.
 - Deleted media-20261204 (TT-038 processed long ago). Kept media-20261205/06/08, media-20261123b, media-voicetest-20261123.
 - Quota day (reset 13:30 IST 8 Dec): 2 uploads, 2 search.list, 1 comment, 1 playlist insert, small reads (~3,500 units).
+
+## Run 2026-12-09 ~12:48 IST (scheduled 09:43 MORNING run, fired late; Mac online)
+- Channel viewCount 35,502 at ~12:50 IST (34,159 at the 8 Dec afternoon run = +1,343 in ~18 h). Subscribers 5. TT-027 2,625, TT-031 1,779, TT-041 1,298, TT-040 1,269, TT-039 1,112, TT-042 1,103, TT-037 1,036, TT-036 1,020, TT-035 651, TT-038 441.
+- Uploaded 1 NEWS Short, private + publishAt, verified in the response:
+  - TT-043 NEWS "GTA 6 just came to Samsung TVs - no console needed 📺" publishAt 2026-12-09T16:00:00Z = 21:30 IST - https://youtu.be/e6Z9U3L98bg (15.8 s, 1080x1920 60 fps; MissMikkaa https://www.twitch.tv/missmikkaa/clip/SmokyEvilWrenchM4xHeh-9-SXFTgDnsom5Kd1 15-18.4, 3-8.1, 11.6-15 s, crop 506x900+717+20 (no facecam, badges, minimap or burned subtitles); muvaellaivy https://www.twitch.tv/muvaellaivy/clip/ScrumptiousBoxyPuffinSquadGoals-LBndMQ8NEpdlRdij 0-3.9 s, crop 528x940+500+110 (no chat/HUD); streamer audio muted, music.py bed seed 31; media-20261209/NEWS-tv.mp4). Build: Mac ~/faceless-shorts/clips20261209 (mk_tv.sh, narr_news_tv.json). Narration checked with transcribe.py (matches the script). Girl streamers.
+- Not added to the playlist (news).
+- First comments (channel account): _7Iu_DVdO3U (TT-041) UgxcvEQNi9FaQkoFXkp4AaABAg, A8NjpdBTw84 (TT-042) UgyKtWh-URsbNb8vd-p4AaABAg - pin both in Studio.
+- Instagram: no InstagramBusinessCLIAPI connection - skipped.
+- 2-uploads-per-IST-day cap (4 Dec): TT-042 (05:30) + TT-043 (21:30) = 2 for 9 Dec. The afternoon run may fill 05:30 IST 10 Dec.
+- Quota day (reset 13:30 IST 8 Dec, so it shares the 8 Dec afternoon run's ~3,500): this run 1 search.list, 2 comments, small reads before 13:30 (~300) + 1 upload after/around 13:30 (1,600).
