@@ -2,6 +2,25 @@
 
 Each run: trends with proof, yesterday's experiment result, then one line per slot (format, theme, why) and ONE experiment with its success measure. Mix about 70% exploit / 30% explore. Formats: story, gag, curiosity, series, countdown, hindi-guide, hindi-news.
 
+## 2026-12-09 afternoon (14:43 IST run, on time; Mac online) - 1 upload (05:30 IST 10 Dec) under the 4 Dec 2-per-IST-day cap
+Channel: viewCount 35,502 (channel total not refreshed since the morning read). Subscribers 5 (0.14 per 1,000 views). Not stalled. TT-042 dog guide 1,142 at ~15 h (on the guide curve, below the 1,500 target), TT-041 patch news 1,300 at ~23 h.
+Yesterday's experiments: TT-041 patch news -> SUCCESS (1,300 at 24 h). TT-042 emotional-reaction guide (target 1,500+ at 24 h) -> 1,142 at ~15 h, likely MISS on views (judge % viewed when the analytics row lands).
+Retention (analytics 2-9 Dec): Metacritic news 79.7%, polar bear 92.2%, cow 69.2%, album news 62.2%, palm 121.5% and alien 153% (loops). No rows yet for TT-041/042.
+Trends (2 search.list since 7 Dec, views 9 Dec):
+- Long 'secret' compilations dominate: 'Hidden Secrets Found On GTA 6 Part 8' 3.98M (60 s) + 'Part 9' 275K, '3 Secret Bulletproof Cars You Missed' 1.13M (2:08), 'I Tested GTA 5's secret trick in GTA 6' 919K (74 s), 'SECRET Cutscenes If You Fail the Prologue' 504K (80 s), 'The secret to the shooting range' 497K (61 s).
+- Short winners: '3 Hidden Fighting Moves' 431K (13 s), 'Hidden Car Controls' 169K (10 s), 'GTA V Legends saying goodbye' egg 112K (14 s), sunken treasure ship 291K (29 s).
+- RADIO MYSTERY is hot: BTwomey 'THERE IS A HIDDEN MESSAGE IN A SONG ON GTA 6' 706K in 2 days (2:42) + 'Hollow Earth mystery' follow-up 58K -> TT-044.
+News and community (Google News RSS 1-2 d + WebSearch):
+- Hidden voice in 'Rhythm of the Night' (Michael Bibi) on CircoLoco Records Radio: town you should not see, lighthouse burning at sea, city under the grass; YouTuber P0LTERGEIST isolated the vocals; unsolved. EW https://www.aol.com/articles/gta-vi-players-discover-creepy-180945000.html , GAMINGbible https://www.gamingbible.com/news/gta-6-hidden-radio-message-mysterious-town-easter-egg-918850-20261208 , Notebookcheck https://www.notebookcheck.net/GTA-6-Mysterious-radio-message-sparks-search-for-hidden-city.1471621.0.html (+ Polygon, IGN, NME, GameSpot headlines). Left out: the timestamp (1:48 vs 'near the end'), the laugh (EW only), the theories (Tenebrae Lux, Dalton Island, Grassrivers). -> TT-044.
+- Guard dogs can be distracted with a treat instead of shot (GamePro.de, GameTyrant, Shazoo 2 Dec; Lifehacker 'Strategic Dog Treats') - follow-up to the #18 dog guide; needs footage.
+- 'Gliding Man' alien conspiracy (IGN, GAMINGbible) - next mystery Short once footage fits.
+- GTA 6 tops the 2027 BAFTA Games Awards longlist with 12 nods (Variety) - needs a 2nd outlet. The Game Awards 2026 show is due this week (GTA 6 nominated for GOTY, abc7ny) - if it wins, that is same-day news for the next run.
+- Skipped: GTA 6 Online cost (rumour), PC 'rumors' (PCMag), Diddy mission (VICE; controversy + story).
+Today:
+- TT-044 NEWS (mystery) "GTA 6 just hid a creepy voice inside a radio song 📻" - 05:30 IST 10 Dec (00:00 UTC) - https://youtu.be/hqakRQ9xLdA. 17.4 s: seaplane gliding over a dark stormy lake (frame 1) -> reeds -> marsh walk past the wreck -> back over the lake, which runs into frame 1 (seamless loop). Captions at cap_y 0.52 (plane in the lower third). Question chip 'DID YOU HEAR THIS?' (no emoji).
+- Bank: no guide footage passed (10 clips checked, see log).
+Experiment: unsolved-mystery news (non-gamer hook: a creepy voice hidden in a song) at US prime time. Success = 1,500+ at 24 h (beats the news average ~1,200) and 80%+ viewed.
+
 ## 2026-12-09 morning (09:43 IST run, fired ~12:48 IST; Mac online) - run as the MORNING run (it is the 09:43 firing), 1 upload under the 4 Dec 2-per-IST-day cap (05:30 TT-042 already counts for 9 Dec)
 Channel: viewCount 35,502 at ~12:50 IST (34,159 at the 8 Dec afternoon run ~18:30 IST = +1,343 in ~18 h - faster than 6-8 Dec's ~765/day). Subscribers 5 (0.14 per 1,000 views). Not stalled.
 Shorts now: TT-027 Easter egg 2,625, TT-031 birds 1,779, TT-041 patch news 1,298 (~15 h), TT-040 Metacritic news 1,269, TT-039 album news 1,112, TT-042 pet the dogs 1,103 (~7 h), TT-037 cow 1,036, TT-036 palm 1,020, TT-035 alien 651, TT-038 polar bear 441.

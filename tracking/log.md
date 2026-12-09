@@ -411,3 +411,14 @@ Learn: channel Shorts median (>24 h old) = 35 views; 3x = 105. Above it: TT-001 
 - Instagram: no InstagramBusinessCLIAPI connection - skipped.
 - 2-uploads-per-IST-day cap (4 Dec): TT-042 (05:30) + TT-043 (21:30) = 2 for 9 Dec. The afternoon run may fill 05:30 IST 10 Dec.
 - Quota day (reset 13:30 IST 8 Dec, so it shares the 8 Dec afternoon run's ~3,500): this run 1 search.list, 2 comments, small reads before 13:30 (~300) + 1 upload after/around 13:30 (1,600).
+
+## Run 2026-12-09 14:43 IST (scheduled, AFTERNOON; Mac online)
+- Channel viewCount 35,502 at ~14:45 IST (same as the morning read - channel total lags; per-video counts moved: TT-042 1,142, TT-041 1,300, TT-040 1,269, TT-039 1,112, TT-037 1,036, TT-038 441). Subscribers 5.
+- Uploaded 1 NEWS Short, private + publishAt, verified in the response:
+  - TT-044 NEWS "GTA 6 just hid a creepy voice inside a radio song 📻" publishAt 2026-12-10T00:00:00Z = 05:30 IST 10 Dec - https://youtu.be/hqakRQ9xLdA (17.4 s, 1080x1920 60 fps; MissMikkaa https://www.twitch.tv/missmikkaa/clip/DaintyWanderingBillJKanStyle-414HL87TS13aEG6h keep 4-7.5, 8.3-12, 21.2-24.6, 25-27.8, 0-4 s (last segment ends where frame 1 starts = seamless loop), crop 506x900+720+30 (no facecam, minimap, badges or burned subtitles), eq gamma 1.15; streamer audio muted, music.py bed seed 47; media-20261209/NEWS-radio.mp4, hosted via the commit URL 1523af9 because the branch raw URL stayed 404 for minutes). Build: Mac ~/faceless-shorts/clips20261209b (mk_radio.sh, narr_news_radio.json, news_radio_lines.txt). Narration checked with transcribe.py (matches). Girl streamer.
+- Not added to the playlist (news). No first comments due (nothing went public since the morning run; TT-043 goes public 21:30 tonight).
+- Instagram: no InstagramBusinessCLIAPI connection - skipped.
+- 2-uploads-per-IST-day cap (Ankush, 4 Dec): 9 Dec already had 2 (TT-042 05:30 + TT-043 21:30), so only the 05:30 IST 10 Dec slot was filled. 10 Dec morning run may add 1 more (TT-044 counts for 10 Dec).
+- Bank: nothing banked. Scouted GTA VI 24 h + 7 d, Clips tabs of Stormfall33 + MissMikkaa; downloaded 10 clips in clips20261209b - dropped Aryssa 'secret door' (sex-toy shelves), MissMikkaa merman (Mile Below club joke - innuendo), Kwoli + Stormfall 'DONT JUMP' (story missions), MissMikkaa Great Escape (heist mission), Stormfall bafta (facecam only, middle finger), Stormfall heart (bike crash, people), Mikkaa 'it looks nice' (facecam outfit), Stormfall friend (other game).
+- Deleted media-20261205 and media-20261206 (TT-039/TT-040 processed). Kept media-20261208/09, media-20261123b, media-voicetest-20261123.
+- Quota day (reset 13:30 IST 9 Dec): 1 upload, 2 search.list, small reads (~1,850 units). The 10 Dec morning run shares this day.
