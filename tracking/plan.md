@@ -2,6 +2,24 @@
 
 Each run: trends with proof, yesterday's experiment result, then one line per slot (format, theme, why) and ONE experiment with its success measure. Mix about 70% exploit / 30% explore. Formats: story, gag, curiosity, series, countdown, hindi-guide, hindi-news.
 
+## 2026-12-12 afternoon (14:43 IST run, fired ~15:55 IST; Mac online) - 2 uploads (21:30 IST 12 Dec + 05:30 IST 13 Dec) under the 4 Dec 2-per-IST-day cap; NO runs on 10-11 Dec
+Channel: viewCount 37,988 (+2,486 since the 9 Dec afternoon run, ~3 days). Subscribers 6 (0.16 per 1,000 views). Not stalled by the rule, but nothing went out for ~58 h; days without a new video get ~50 views (7 Dec: 54), so every missed run costs ~1,000 views.
+Yesterday's experiments: TT-044 radio mystery news (success = 1,500+ at 24 h, 80%+ viewed) -> 1,161 views, 79.98% viewed = MISS on views, hit on retention. TT-043 Samsung TV access news (success = 1,300+) -> 13 views = FAIL (no first push at all; 'tech access' news does not interest our Shorts audience). TT-041 patch news 84.1% viewed, TT-042 dog guide 122.5% (loop) = best retention lately.
+Retention (analytics 5-12 Dec): dog guide 122.5%, polar bear 95.0%, patch news 84.1%, radio news 80.0%, Metacritic news 79.5%, album news 62.1%. Loop endings keep winning.
+Trends (2 search.list, Shorts since 9 Dec, views 12 Dec):
+- 'Best Scoop Containers in GTA6' 1.26M (96 s), '3 Weird Ways to Get Secret Rewards' 697K (39 s), 'Tommy Vercetti's Grave - GTA VI Easter Egg' 630K (21 s, nostalgia), 'Creepiest Secret: The Man You Can't Kill' 503K, '5 Hidden Item Locations' 413K, 'Capri Cops Secret Cage House' 245K, '99% Missed This Detail' 255K (8 s), '2 Hidden Combat Shortcuts' 193K (13 s), 'Sea monster' 126K.
+- Loot/item locations + nostalgia eggs lead; very short single finds (8-21 s) still reach 200-600K.
+News and community (Google News RSS 2-3 d + WebSearch):
+- REAL NEWS: GTA 6 won Game of the Year at The Game Awards (10 Dec), 8 of 9 nominations (Wccftech https://wccftech.com/grand-theft-auto-vi-wins-goty-tga-2026-most-awarded-game/ + New Game Network https://www.newgamenetwork.com/gta-vi-game-of-year/ ; Guardian, Variety, NBC, Polygon, IGN headlines). Record claim disputed (Forbes, GameSpot asterisk) -> left out. -> TT-045.
+- Pink 'Barbie' house / Harold Toye card (Gfinity 7-9 Dec; Beebom + Noobfeed card guides; 'A CASA DA BARBIE escondida no GTA 6' Short) -> TT-046 with Fuzhpuzy footage.
+- How-to demand from big outlets: DSLR camera (Polygon), Dog Island (Mashable), ghost girl (Radio Times), secret anime car (IGN India), Peewees billboards prize (VICE), Scarface + Mario & Luigi eggs (Insider Gaming), Ghostbusters car + Pet Cemetery + Fountain of Youth (Eurogamer). All need footage.
+- New infinite money glitch after the 8 Dec patch (ScreenRant, VICE, DualShockers) - skipped (exploit, may be patched). Leak recap / PC release / GTA Online timing - skipped (rumour).
+Today:
+- TT-045 NEWS "GTA 6 just won Game of the Year 🏆" - 21:30 IST 12 Dec (16:00 UTC) - https://youtu.be/Tov84MBbeCk. 16.4 s: drawbridge jump (frame 1) -> landing with the skyline -> Elina highway -> cones -> causeway run-up that loops into the jump. Chip 'DID YOU WATCH IT?'.
+- TT-046 GUIDE #19 "GTA 6 Secret #19: the all-pink garage hiding a rare card 🦩" - 05:30 IST 13 Dec (00:00 UTC) - https://youtu.be/wh01yhA47Qo. 14.8 s: card in hand (frame 1) -> pink car fins / car / flamingos -> card flip -> card rising loops into frame 1. Chip 'FOUND IT YET?'. Crops keep the character out (body-framing rule).
+Experiment: award news with the biggest non-gamer hook so far (Game of the Year). Success = 1,500+ at 24 h and 80%+ viewed. Guide #19 tests a collectible/card topic with a card-in-hand payoff frame: success = 1,300+ at 24 h, 85%+ viewed.
+Next guide ideas with fresh demand: Tommy Vercetti's grave (630K), Scoop containers (1.26M), exploding whale (facts ready), Paul Walker Eclipse garage (facts ready).
+
 ## 2026-12-09 afternoon (14:43 IST run, on time; Mac online) - 1 upload (05:30 IST 10 Dec) under the 4 Dec 2-per-IST-day cap
 Channel: viewCount 35,502 (channel total not refreshed since the morning read). Subscribers 5 (0.14 per 1,000 views). Not stalled. TT-042 dog guide 1,142 at ~15 h (on the guide curve, below the 1,500 target), TT-041 patch news 1,300 at ~23 h.
 Yesterday's experiments: TT-041 patch news -> SUCCESS (1,300 at 24 h). TT-042 emotional-reaction guide (target 1,500+ at 24 h) -> 1,142 at ~15 h, likely MISS on views (judge % viewed when the analytics row lands).
