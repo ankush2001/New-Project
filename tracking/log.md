@@ -435,3 +435,8 @@ Learn: channel Shorts median (>24 h old) = 35 views; 3x = 105. Above it: TT-001 
 - 2-uploads-per-IST-day cap (4 Dec): 12 Dec = TT-045 (21:30); 13 Dec = TT-046 (05:30), so the 13 Dec morning run may add 1.
 - Scouted GTA VI 24 h + 7 d (~85 clips). Downloaded 6 in clips20261212: hanner 'secret found' (restaurant toilet - no), Vargskelethor 'GTA backrooms' (fall-through-map glitch - no guide facts), Aryssa 'secret door' (dark trophy room, dropped 9 Dec already), KYR + Elina (used for news), Fuzhpuzy (used for #19).
 - Quota day (reset 13:30 IST 12 Dec): 2 uploads, 2 search.list, 2 comments, 1 playlist insert, small reads (~3,600 units). The 13 Dec morning run shares this day.
+
+## 2026-12-23 ~13:15 IST - task restarted (chat with Ankush, no uploads)
+- The scheduled task had been suspended since 13 Dec 09:43 IST because the Mac was not reachable (suspension_reason device_absent). The last run (12 Dec) had succeeded. No runs 13-23 Dec.
+- Channel 40,893 views, 7 subscribers. Last videos: TT-045 1,496 views / 86% viewed, TT-046 1,222 / 114%.
+- READ FIRST: "STANDING RULES" at the top of tracking/plan.md (2 Shorts per IST day, stay ahead, run lock, no weekly long video, corrected stall check).

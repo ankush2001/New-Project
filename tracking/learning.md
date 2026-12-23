@@ -56,3 +56,5 @@
 - 2026-12-09: whisper-venv python has no PIL - run clip.py and narrate.py with python3 (transcribe.py stays on whisper-venv).
 - 2026-12-12: 'Access' tech news (Samsung TV, TT-043) got 13 views - the Shorts feed gave it no first push; stick to news with a mystery/award/ranking hook. Missing 2 days of uploads drops the channel to ~50 views/day, so a late run still beats no run.
 - 2026-12-12: With a female streamer whose camera frames the character from behind, cut the guide from shots where the character is out of frame (car, decor, the card in hand) - a 9:16 crop beside her plus a first-person card shot made a full 14.8 s guide with no body framing.
+
+- 2026-12-23: award news TT-045 hit 1,496 views at 85.6% viewed (best news so far) and the looped pink garage guide held 113.8%. Ten days without uploads took the channel from 2,417 views/day to about 10: consistency matters more than any edit.

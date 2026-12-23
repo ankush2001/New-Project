@@ -2,6 +2,26 @@
 
 Each run: trends with proof, yesterday's experiment result, then one line per slot (format, theme, why) and ONE experiment with its success measure. Mix about 70% exploit / 30% explore. Formats: story, gag, curiosity, series, countdown, hindi-guide, hindi-news.
 
+## STANDING RULES (updated 23 Dec 2026 - every run reads this first; keep this section on top)
+Ankush asked on 23 Dec to improve and restart this task. Where the task prompt has older numbers or limits, use these. The safety rules in the prompt (NEVER list, no spoilers, 2 sources, private + publishAt) stay as they are.
+
+1. ONE RUN AT A TIME: start with `find ~/faceless-shorts/.run.lock -maxdepth 0 -mmin +90 -exec rmdir {} \; 2>/dev/null; mkdir ~/faceless-shorts/.run.lock && echo GO || echo BUSY`. BUSY = another copy is working: end quietly, build nothing. When finished: `rmdir ~/faceless-shorts/.run.lock`. (6 Dec had two copies at once.)
+2. CAP (Ankush, 4 Dec): max 2 Shorts per IST day, both runs together, counted by publish day. This replaces "max 2 morning / max 3 afternoon / 5 uploads". Keep runs lean: at most 2 search.list calls and about 10 downloaded clips.
+3. SLOTS: 21:30 and 05:30 IST first; 19:30 or 23:30 only as replacements.
+4. STAY AHEAD: missed runs are the biggest loss (10-11 Dec and 13-23 Dec: nothing went out, views fell from 2,417 on 12 Dec to about 10 a day). Time-bound news takes the nearest slot; an evergreen guide takes the next free slot after it, up to 48 h ahead. Bank any extra finished guide in tracking/queue-YYYYMMDD.json with its MP4 on a media branch, so a run without the Mac can still upload it. Aim for 2 banked guides. A banked guide is not an upload, so it does not count toward the cap.
+5. STALL CHECK: "stalled" needs at least 2 Shorts that are 24 h+ old, published in the last 72 h, and all under 50 views. No recent uploads = a gap, not a stall: publish normally.
+6. NO WEEKLY LONG VIDEO for now: LONG-003 and LONG-004 got 9 and 6 views. Skip format G and the related-video step.
+7. TOPICS (YouTube Analytics 27 Nov-20 Dec, views / % viewed):
+   - Best: real Easter egg 2,625 / 108%, birdwatching 1,782 / 76%, pet alligator 1,581 / 57%, Game of the Year news 1,496 / 86%, Bugatti 1,380 / 83%, update news 1,328 / 84%.
+   - Failed: Samsung TV access news 13, polar bear 449 (13 Dec onward: no more news about where or how to buy/stream the game).
+   - Pick subjects a non-gamer understands at once: a real animal, a real-world joke, a famous award or record, a mystery. News and guides perform about the same (~1,000-1,500), so use news when there is no guide footage.
+8. LOOP: the Shorts whose last shot runs into frame 1 hold 108-153% viewed (egg, pet the dogs, pink garage, palm hunt, alien dream). Make every Short loop, 13-18 s. A high % alone did not lift views, so the topic and frame 1 matter most.
+9. SUBSCRIBERS are the weak spot: 7 on 40,893 views. In the description, right before the playlist line, add: "New GTA 6 secrets and news almost every day - subscribe so you don't miss the next one." Not on screen and not spoken. Report subscribers per 1,000 views.
+10. NEXT NUMBER: take it from scoreboard.csv (on 23 Dec the next guide is #20, the next ID is TT-047). Ignore "#13" in the prompt.
+11. KNOWN TOOL TRAPS: run clip.py and narrate.py with python3 (whisper-venv has no PIL), transcribe.py with whisper-venv; this ffmpeg has no drawtext; in zsh write ${V}[v]; if the branch raw URL is 404 use the commit-SHA raw URL; if a push drops use `git -c http.version=HTTP/1.1 push`; transcribe every OmniVoice line, it sometimes returns noise.
+12. FIRST RUN AFTER THE GAP: check news and finds since 13 Dec, not only the last 48 h, and re-check that older banked facts still hold after any game update. Start with the strongest non-gamer hook. Ideas with demand: Tommy Vercetti's grave (630K Short), Scoop containers (1.26M), exploding whale (facts checked 5 Dec). Each still needs footage and 2 sources checked that day.
+13. REPORT: put missed runs and the Mac's state in the first line.
+
 ## 2026-12-12 afternoon (14:43 IST run, fired ~15:55 IST; Mac online) - 2 uploads (21:30 IST 12 Dec + 05:30 IST 13 Dec) under the 4 Dec 2-per-IST-day cap; NO runs on 10-11 Dec
 Channel: viewCount 37,988 (+2,486 since the 9 Dec afternoon run, ~3 days). Subscribers 6 (0.16 per 1,000 views). Not stalled by the rule, but nothing went out for ~58 h; days without a new video get ~50 views (7 Dec: 54), so every missed run costs ~1,000 views.
 Yesterday's experiments: TT-044 radio mystery news (success = 1,500+ at 24 h, 80%+ viewed) -> 1,161 views, 79.98% viewed = MISS on views, hit on retention. TT-043 Samsung TV access news (success = 1,300+) -> 13 views = FAIL (no first push at all; 'tech access' news does not interest our Shorts audience). TT-041 patch news 84.1% viewed, TT-042 dog guide 122.5% (loop) = best retention lately.
