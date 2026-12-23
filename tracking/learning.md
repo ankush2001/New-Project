@@ -58,3 +58,4 @@
 - 2026-12-12: With a female streamer whose camera frames the character from behind, cut the guide from shots where the character is out of frame (car, decor, the card in hand) - a 9:16 crop beside her plus a first-person card shot made a full 14.8 s guide with no body framing.
 
 - 2026-12-23: award news TT-045 hit 1,496 views at 85.6% viewed (best news so far) and the looped pink garage guide held 113.8%. Ten days without uploads took the channel from 2,417 views/day to about 10: consistency matters more than any edit.
+- 2026-12-23: Twitch clip titles almost never name a fresh secret; two streamers' clips of the same mission (catsen + Samwitch, Sisters of the Sea) combined into one guide gave every step real footage. When a clip shows violence after the payoff, cut before it and tease it in the last line instead of showing it.

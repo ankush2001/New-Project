@@ -22,6 +22,24 @@ Ankush asked on 23 Dec to improve and restart this task. Where the task prompt h
 12. FIRST RUN AFTER THE GAP: check news and finds since 13 Dec, not only the last 48 h, and re-check that older banked facts still hold after any game update. Start with the strongest non-gamer hook. Ideas with demand: Tommy Vercetti's grave (630K Short), Scoop containers (1.26M), exploding whale (facts checked 5 Dec). Each still needs footage and 2 sources checked that day.
 13. REPORT: put missed runs and the Mac's state in the first line.
 
+## 2026-12-23 afternoon (fired 13:10 IST, first run after the 10-day gap; Mac online) - 1 upload (21:30 IST 23 Dec); 05:30 IST 24 Dec left empty
+Channel: 40,893 views, 7 subscribers (0.17 per 1,000 views). Gap, not a stall. Days without uploads: ~10 views/day.
+Last experiments (12 Dec): award news TT-045 = 1,496 / 85.6% (MISS on 1,500 by 4 views, hit on retention, best news so far); card guide TT-046 = 1,222 / 113.8% (MISS on 1,300, hit on retention - the loop works).
+Retention finding: loops keep winning (TT-046 114%, TT-042 189% on few views). Today's edit: frame 1 = the orca sliding out of the truck (eye patch visible, captions moved below it), 4 steps in 15.7 s, last shot = the truck bed one frame before frame 1.
+Trends (2 search.list since 16 Dec, views 23 Dec):
+- 'GTA 6 Developers Didn't Expect Players to Be This Creative' 7.0M (16 s), 'The Dark Secret Behind GTA 6's Meteorites' 2.8M, 'GTA 6's Biggest Unsolved Mystery' 1.9M, 'What's Hidden Under The GTA 6 Map?' 1.7M, 'NEVER Help Rosebud Free The Orca (Secret Mission)' 1.5M (64 s) -> today's topic, 'Swap Hides A Terrifying Secret' 1.4M, 'Drunk Fisherman Can Make You Filthy Rich' 1.1M, '3 Secret Outfits' 1.1M, 'Swamp Witch Wanted to Be Young Forever' 870K, '7 Strangest Mutant Animals' 702K.
+- Mystery / dark-secret framing and animals lead; short single finds still work.
+News and community (Google News RSS 7 d + WebSearch):
+- Orca side mission 'Sisters of the Sea' went viral (The Tab 14 Dec 'viral GTA 6 side mission'; PowerPyx walkthrough) -> TT-047.
+- Christmas House in Key Lento (Insider Gaming, Gfinity, GTA BOOM 'scan it all year') -> top pick for 24 Dec, no footage yet.
+- Pet Cemetery / ghost cats (VICE, Polygon), meteorites + immortality (GameSpot), Wishing Well + Christmas House (Eurogamer), Indy100 '78 best Easter eggs' -> guide ideas, need footage.
+- Real news checked: 'GTA 6 still 55% of players' gaming time' (GamesIndustry.biz only - no 2nd outlet, skipped); snow = modded files (skipped); sales '60M copies / $5B' = 'reportedly' (skipped).
+Today:
+- TT-047 GUIDE #20 'GTA 6 Secret #20: rescue a real orca from the aquarium 🐋' - 21:30 IST 23 Dec (16:00 UTC) - https://youtu.be/zv2iwgN_Txs. Chip 'WOULD YOU DO THIS?'. Why: real animal + Free Willy hook a non-gamer gets at once, 1.5M trending Short on the same mission, animals = our best topic group.
+- 05:30 IST 24 Dec: EMPTY. Nothing else passed (19 clips checked, see log.md); no bank.
+Experiment: twist-tease ending ('Just don't stay for what it does next.') on an animal guide. Success = 1,500+ views at 24 h, 85%+ viewed and at least 1 comment.
+For the 24 Dec morning run: build the Christmas House guide if any footage turns up (search streamers who play near Key Lento / Jason's first house; try the GTA VI 24 h page again), schedule it 17:30-21:30 IST 24 Dec (Christmas Eve morning in the US).
+
 ## 2026-12-12 afternoon (14:43 IST run, fired ~15:55 IST; Mac online) - 2 uploads (21:30 IST 12 Dec + 05:30 IST 13 Dec) under the 4 Dec 2-per-IST-day cap; NO runs on 10-11 Dec
 Channel: viewCount 37,988 (+2,486 since the 9 Dec afternoon run, ~3 days). Subscribers 6 (0.16 per 1,000 views). Not stalled by the rule, but nothing went out for ~58 h; days without a new video get ~50 views (7 Dec: 54), so every missed run costs ~1,000 views.
 Yesterday's experiments: TT-044 radio mystery news (success = 1,500+ at 24 h, 80%+ viewed) -> 1,161 views, 79.98% viewed = MISS on views, hit on retention. TT-043 Samsung TV access news (success = 1,300+) -> 13 views = FAIL (no first push at all; 'tech access' news does not interest our Shorts audience). TT-041 patch news 84.1% viewed, TT-042 dog guide 122.5% (loop) = best retention lately.
