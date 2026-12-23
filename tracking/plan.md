@@ -22,6 +22,15 @@ Ankush asked on 23 Dec to improve and restart this task. Where the task prompt h
 12. FIRST RUN AFTER THE GAP: check news and finds since 13 Dec, not only the last 48 h, and re-check that older banked facts still hold after any game update. Start with the strongest non-gamer hook. Ideas with demand: Tommy Vercetti's grave (630K Short), Scoop containers (1.26M), exploding whale (facts checked 5 Dec). Each still needs footage and 2 sources checked that day.
 13. REPORT: put missed runs and the Mac's state in the first line.
 
+## 2026-12-23 second afternoon run (14:43 IST; Mac online) - 1 upload (05:30 IST 24 Dec)
+Channel: 40,893 views, 7 subscribers (unchanged since 13:12). TT-047 goes out 21:30 IST today.
+Research (Google News RSS 1-3 d): Christmas House guides (GTA BOOM, Eurogamer, Insider Gaming, Techloy), ghost cats / pet cemetery (Polygon, TheGamer, destroy all fanboys), Scoop container Vice City throwback (GAMINGbible) + 17 Scoop vehicles (HotCars), 'Rockstar has not announced a snow update' (finchannel - no news to report), Xbox network outage (WKRC/KEYE - not about the game itself, skipped), 'why no post-game' (VICE, Forbes - touches the ending, skipped as spoiler-adjacent). Tiny Arthur Morgan chihuahua (Beebom, Hold to Reset, ofzenandcomputing, Red Bull list) -> TT-048.
+Today:
+- TT-048 GUIDE #21 'GTA 6 Secret #21: the tiny cowboy riding a chihuahua 🤠' - 05:30 IST 24 Dec (US prime time 23 Dec) - https://youtu.be/qwBGFiob6eY. Chip 'DID YOU KNOW THIS?'. Why: animal + RDR2 nostalgia + a real-world joke (cowboy on a dog) a non-gamer gets in frame 1; dog guides did 1,000-1,600 before (jet ski dog, pet the dogs).
+Edit: 13.1 s, 4 lines, frame 1 = photo-mode close-up of the dog and rider, last shot is the same camera move 1 frame before frame 1 (seamless loop), no character on screen.
+Experiment: shortest guide since TT-027 (13.1 s) with a nostalgia twist line. Success = 1,500+ views at 24 h and 95%+ viewed.
+For the 24 Dec morning run: ONE slot left on 24 Dec (cap). Christmas House still the top pick if any footage appears (search Clips tabs for 'christmas', 'santa', 'poodle', 'lights'); else build a bank guide (ghost cats, Scoop containers, Tommy Vercetti's grave) for 21:30 IST 24 Dec or 05:30 25 Dec.
+
 ## 2026-12-23 afternoon (fired 13:10 IST, first run after the 10-day gap; Mac online) - 1 upload (21:30 IST 23 Dec); 05:30 IST 24 Dec left empty
 Channel: 40,893 views, 7 subscribers (0.17 per 1,000 views). Gap, not a stall. Days without uploads: ~10 views/day.
 Last experiments (12 Dec): award news TT-045 = 1,496 / 85.6% (MISS on 1,500 by 4 views, hit on retention, best news so far); card guide TT-046 = 1,222 / 113.8% (MISS on 1,300, hit on retention - the loop works).
