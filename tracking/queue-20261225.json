@@ -1,0 +1,24 @@
+[
+ {
+  "id": "TT-049",
+  "order": 1,
+  "status": "QUEUED - YouTube upload refused at ~02:00-02:25 IST 25 Dec (Zapier: 429 Too Many Requests x5, then 'This action has been throttled without retry'). Retry after the 13:30 IST quota reset (one-time scheduled task at 13:45 IST). Before uploading, check the uploads playlist for this title so it is never uploaded twice.",
+  "format": "guide",
+  "secret": 22,
+  "pillar": "easter-eggs / christmas",
+  "video": "https://raw.githubusercontent.com/ankush2001/New-Project/c7179e2c2579ab0fb8f7f02f4efd58bf6f835955/GUIDE-boat.mp4",
+  "video_alt": "https://cdn.jsdelivr.net/gh/ankush2001/New-Project@c7179e2c2579ab0fb8f7f02f4efd58bf6f835955/GUIDE-boat.mp4",
+  "length_sec": 17.0,
+  "title": "GTA 6 Secret #22: steal the Christmas boat from Key Lento 🎄",
+  "publish_ist": "2026-12-25 21:30 (was 05:30; if 21:30 has passed use the next free slot: 05:30 IST 26 Dec = 2026-12-26T00:00:00Z)",
+  "publish_at": "2026-12-25T16:00:00Z",
+  "tags": ["gta 6", "gta 6 secrets", "gta 6 christmas", "christmas house", "rudolph tao", "key lento", "lunity", "theft talk", "shorts"],
+  "category_id": "20",
+  "default_language": "en",
+  "default_audio_language": "en",
+  "description": "Credit: Lunity (Twitch) https://www.twitch.tv/lunity/clip/CleverSmokyMangoKlappa-fA7-9EOzjZkeKtqd\n\nThe Christmas House in GTA 6 has its own Christmas boat, and you can steal it.\n1. Go to the Christmas House on Sunset Drive in Key Lento (southwest of the Badger R&D Tower, near the Key Lento Fleeca bank).\n2. The Nagasaki Rudolph Tao, with a red nose and \"Happy Holidays!\" on the side, is parked out front on its trailer.\n3. Hook it to any vehicle that can tow a trailer. It has an alarm but no tracker.\nThen take it out to sea... just don't go diving next to it. Lunity found that out the hard way.\n\nWould you keep the Christmas boat or leave it for the owner? 👇\n\nSources: Gfinity, KeenGamer, games.gg (checked 25 Dec 2026). Narration: AI voice.\nFan channel, not affiliated with Rockstar Games. Gameplay credit: Lunity.\nNew GTA 6 secrets and news almost every day - subscribe so you don't miss the next one.\nMore GTA 6 secrets: https://www.youtube.com/playlist?list=PLfnpr5tx7Dbs\n#gta6 #gta6secrets #christmas #gta6tips #shorts",
+  "after_upload": "add to playlist PLfnpr5tx7Dbs; log the youtu.be link in log.md + scoreboard.csv (TT-049 row says queued)",
+  "first_comment": "Would you keep the Christmas boat or leave it for the owner? 👇 Every GTA 6 secret we've found so far: https://www.youtube.com/playlist?list=PLfnpr5tx7Dbs",
+  "qa": "whisper check matches the 4-line script + Lunity 'The big fish just wants... Merry Christmas.'; 9:16 crops 480x853 inside x 340-1510 / y 105-958 (facecam, chat, HUD, minimap, SUB GOAL, burned stream captions and beer prompt out); frame 1 = lit boat with candy canes + antlers, last shot (src 13.0-14.4) runs straight into frame 1 (src 14.4); no blood, the shark lunges at the player only"
+ }
+]
