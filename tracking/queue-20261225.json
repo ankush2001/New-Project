@@ -2,7 +2,7 @@
  {
   "id": "TT-049",
   "order": 1,
-  "status": "QUEUED - YouTube upload refused at ~02:00-02:25 IST 25 Dec (Zapier: 429 Too Many Requests x5, then 'This action has been throttled without retry'). Retry after the 13:30 IST quota reset (one-time scheduled task at 13:45 IST). Before uploading, check the uploads playlist for this title so it is never uploaded twice.",
+  "status": "QUEUED - YouTube upload refused at ~02:00-02:25 IST 25 Dec (Zapier: 429 Too Many Requests x5, then 'This action has been throttled without retry'). Next run: upload this first (try at 09:43 IST; if throttled again, the 14:43 run after the 13:30 IST quota reset). Before uploading, check the uploads playlist for this title so it is never uploaded twice.",
   "format": "guide",
   "secret": 22,
   "pillar": "easter-eggs / christmas",
