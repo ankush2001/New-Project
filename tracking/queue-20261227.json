@@ -94,5 +94,19 @@
   "after_upload": "add to playlist PLfnpr5tx7Dbs; log the youtu.be link in log.md + scoreboard.csv (TT-051 row says queued)",
   "first_comment": "Would you walk up to it or watch from far away? 👇 Every GTA 6 secret we've found so far: https://www.youtube.com/playlist?list=PLfnpr5tx7Dbs",
   "qa": "whisper on the final matches the 4-line script (GTA [6] marked unsure only); 9:16 crops 607x1080 at x=880 (x=915 for 12.1-16.4) keep Lucia (x<880), facecam + chat (x>=1524), HUD and counter out; frame 1 = whale bursting (src 6.7), cut 7.55-8.2 where the camera pans off the wound; last shot (approach, src 0.6-6.7) runs straight into frame 1; streamer audio ducked 0.15 (only 'my god' in range; 'holy s***' at 22 s and contraband talk at 27 s+ are outside the used ranges); cocaine loot left out of the script and description; gore kept to the wound and sand stains, no close-up of the insides"
+ },
+ {
+  "id": "TT-052",
+  "order": 4,
+  "status": "UPLOADED 27 Dec ~15:40 IST - https://youtu.be/9rtOLYidfFI (private, publishAt 2026-12-29T00:00:00Z, processed; added to playlist PLfnpr5tx7Dbs)",
+  "format": "guide",
+  "secret": 24,
+  "pillar": "animals / encounter",
+  "video": "https://raw.githubusercontent.com/ankush2001/New-Project/85d5f1754fda9dd6a37aedb18e3e023b6325bc4e/GUIDE-tiger.mp4",
+  "length_sec": 10.2,
+  "title": "GTA 6 Secret #24: free the tiger locked in a van 🐯",
+  "publish_at": "2026-12-29T00:00:00Z",
+  "first_comment": "Would you open the back of the van, or just drive away? 👇 Every GTA 6 secret we've found so far: https://www.youtube.com/playlist?list=PLfnpr5tx7Dbs",
+  "qa": "whisper matches the 4-line script; frame 1 = tiger pouncing on Jason, last shot (src 10.6-11.0) runs into frame 1 (src 11.0); facecam, HUD text, 'Overpowered', weapon wheel, HUD 'I' marker and 'wasted' screen out; animal attacks the player only (small red injury streak on Jason's back in the run)"
  }
 ]

@@ -68,3 +68,5 @@
 - 27 Dec: retention is solved (orca 88%, chihuahua 96%) but views still stop at ~1,200 - topic/frame-1 reach is the lever, plus not missing days (no video = ~130 views/day).
 - 27 Dec: the Zapier upload throttle lasts all morning IST (08:00-09:45 refused); morning runs should build + queue and leave a follow-up for just after 13:30 IST. Category clip titles rarely name the secret, but a 30 s clip titled with the thing itself ('Whale Explosion') turned a 3-week-old idea into a guide in one run - search the 7 d page for nouns from the ideas list.
 
+- 27 Dec afternoon: old banked footage can unlock a guide once the facts catch up (Cohh tiger clip from 28 Nov was dropped for "no matching facts"; games.gg now explains the location differences = random encounter). Re-check bank.md footage against new guide articles before scouting from zero.
+- 27 Dec: TT-052 is the shortest guide yet (10.2 s, payoff-first pounce, loop). Compare its 24 h views and % viewed with the 13 s whale/chihuahua guides.
