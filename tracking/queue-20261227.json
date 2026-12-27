@@ -2,7 +2,7 @@
  {
   "id": "TT-049",
   "order": 1,
-  "status": "QUEUED - upload refused 27 Dec ~08:00-08:45 IST (Zapier 429 Too Many Requests x4; same as 25 Dec 02:00 IST). Uploads worked right after the 13:30 IST quota reset (23 Dec 14:55), so upload after 13:30 IST. Check the uploads playlist for this title first.",
+  "status": "UPLOADED 27 Dec ~14:13 IST - https://youtu.be/9utjcfzrIDY (private, publishAt 2026-12-27T16:00:00Z, processed; added to playlist PLfnpr5tx7Dbs)",
   "format": "guide",
   "secret": 22,
   "pillar": "easter-eggs / christmas",
@@ -34,7 +34,7 @@
  {
   "id": "TT-050",
   "order": 2,
-  "status": "QUEUED - built 27 Dec morning run; upload after 13:30 IST (Zapier 429 before). Check the uploads playlist for this title first.",
+  "status": "UPLOADED 27 Dec ~14:13 IST - https://youtu.be/BVT2stFP6T8 (private, publishAt 2026-12-28T00:00:00Z, processed; added to playlist PLfnpr5tx7Dbs)",
   "format": "news",
   "secret": null,
   "pillar": "news / record",
@@ -66,7 +66,7 @@
  {
   "id": "TT-051",
   "order": 3,
-  "status": "QUEUED - built 27 Dec 09:43 morning run; upload after 13:30 IST (Zapier 429 before). Check the uploads playlist for this title first.",
+  "status": "UPLOADED 27 Dec ~14:13 IST - https://youtu.be/MyujpX-itwE (private, publishAt 2026-12-28T16:00:00Z, processed; added to playlist PLfnpr5tx7Dbs)",
   "format": "guide",
   "secret": 23,
   "pillar": "animals / easter-eggs / real-world reference",

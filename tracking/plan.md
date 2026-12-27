@@ -35,7 +35,7 @@ News and community (Google News RSS 1-2 d + WebSearch):
 Today:
 - TT-051 GUIDE #23 'GTA 6 Secret #23: the whale that explodes when you get close 💥' -> 21:30 IST 28 Dec (16:00 UTC; 27 Dec and 28 Dec 05:30 are taken by TT-049/TT-050 under the 2-a-day cap). QUEUED. 13.1 s: burst (frame 1) -> torn whale from the dunes ('Oregon, 1970') -> the walk up the beach, which runs into frame 1. Chip 'WOULD YOU GET CLOSE?'. Footage WhatifJulia.
 Experiment: real-world history hook (Oregon 1970 dynamite whale) on an animal secret, 13 s loop. Success = 1,500+ views at 24 h and 90%+ viewed.
-For the 27 Dec AFTERNOON run (14:43): check the uploads playlist first - the 13:50 follow-up should already have uploaded TT-049/050/051. If not, upload them (after 13:30 IST). 27 Dec and 28 Dec are then full (cap 2/day). Build 1-2 bank guides (Stranger Things cave, T-Rex sculpture or ghost cat if footage turns up).
+UPDATE 14:13 IST: TT-049 https://youtu.be/9utjcfzrIDY, TT-050 https://youtu.be/BVT2stFP6T8, TT-051 https://youtu.be/MyujpX-itwE uploaded + scheduled + in the playlist (13:52 still throttled, 14:13 worked). For the 27 Dec AFTERNOON run (14:43): do NOT upload more for 27-28 Dec. 27 Dec and 28 Dec are then full (cap 2/day). Build 1-2 bank guides (Stranger Things cave, T-Rex sculpture or ghost cat if footage turns up).
 
 ## 2026-12-27 morning (the 26 Dec 14:43 IST AFTERNOON firing, fired ~17 h late at 07:58 IST 27 Dec -> run as the MORNING run; Mac online) - 0 uploads verified (Zapier YouTube upload 429 x4); TT-049 + TT-050 QUEUED in queue-20261227.json
 Missed runs: no run between 25 Dec 01:13 IST and now (25 Dec morning + afternoon, 26 Dec morning + afternoon). Nothing went out 24 Dec 05:30 -> now.

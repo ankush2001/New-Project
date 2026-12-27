@@ -492,3 +492,13 @@ Learn: channel Shorts median (>24 h old) = 35 views; 3x = 105. Above it: TT-001 
 - First comments: none due. Instagram: no InstagramBusinessCLIAPI connection - skipped.
 - Quota (26 Dec quota day, resets 13:30 IST): 2 search.list, small reads, 1 refused upload.
 
+## 2026-12-27 ~14:12 IST (follow-up of the 09:43 morning run, after the 13:30 IST quota reset)
+- Run lock taken at 13:50 (GO). 13:52 IST upload try: still "throttled without retry". 14:13 IST retry: WORKED.
+- UPLOADED TT-049 GUIDE #22 Christmas boat - private, publishAt 2026-12-27T16:00:00Z (21:30 IST 27 Dec) - https://youtu.be/9utjcfzrIDY
+- UPLOADED TT-050 NEWS biggest US launch - private, publishAt 2026-12-28T00:00:00Z (05:30 IST 28 Dec) - https://youtu.be/BVT2stFP6T8
+- UPLOADED TT-051 GUIDE #23 exploding whale - private, publishAt 2026-12-28T16:00:00Z (21:30 IST 28 Dec) - https://youtu.be/MyujpX-itwE
+- All three uploadStatus processed / processing succeeded. Playlist PLfnpr5tx7Dbs: added at positions 21, 22, 23.
+- Cap: 27 Dec = TT-049; 28 Dec = TT-050 + TT-051 (full). The 14:43 afternoon run should not upload more for 27-28 Dec; next free slot 21:30 IST 29 Dec (05:30 29 Dec too). First comments due after each goes public.
+- Quota (27 Dec quota day, resets 13:30 IST 28 Dec, shared with the 28 Dec morning run): 3 uploads, 3 playlist inserts, small reads (~5,000 units). Max 2 more uploads before the next reset.
+- Learning: the Zapier throttle cleared ~40 min after the 13:30 IST reset (13:52 refused, 14:13 worked).
+
