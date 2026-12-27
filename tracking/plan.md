@@ -22,6 +22,21 @@ Ankush asked on 23 Dec to improve and restart this task. Where the task prompt h
 12. FIRST RUN AFTER THE GAP: check news and finds since 13 Dec, not only the last 48 h, and re-check that older banked facts still hold after any game update. Start with the strongest non-gamer hook. Ideas with demand: Tommy Vercetti's grave (630K Short), Scoop containers (1.26M), exploding whale (facts checked 5 Dec). Each still needs footage and 2 sources checked that day.
 13. REPORT: put missed runs and the Mac's state in the first line.
 
+## 2026-12-27 morning 2 (09:43 IST scheduled MORNING firing, on time; Mac online) - TT-051 GUIDE #23 built + QUEUED; uploads still throttled
+Run lock GO (the 07:58 run had finished). Channel 43,331 views (same as 08:00), 7 subscribers (0.16 per 1,000 views). No video went public since 24 Dec -> no first comments due.
+Upload: one youtube_upload_video try for TT-049 at ~09:45 IST -> "This action has been throttled without retry." Scheduled an in-session follow-up at 13:50 IST (after the 13:30 reset) that uploads TT-049, TT-050 and TT-051 from queue-20261227.json, checks the playlist first, adds playlist items and logs. The 14:43 run must check the uploads playlist before uploading anything from the queue.
+Trends (search.list 'gta 6 secret' Shorts since 24 Dec 12:00 UTC): '5 Secret Outfits Rockstar Hid' 988K (69 s), '2 Hidden Legendary Weapons at Black Eagle' 921K, 'Cows decompose' 818K (38 s, Spanish), Stormfall33 'The Secret Character' 797K (68 s), DarkViperAU 'Secret Mansion With Crazy Loot' 739K (29 s), 'Python Ate This Influencer' 727K (24 s), 'You Can Find DINOSAUR' 479K (71 s), pet cemetery 286K. Real-world/animal hooks + loot spots win. Stranger Things cave already has 25+ Shorts since 15 Dec (446K top) -> late, skipped for now.
+News and community (Google News RSS 1-2 d + WebSearch):
+- Exploding beached whale (GTA BOOM + Hold to Reset, both 26 Dec copies agree: north tip of the beach north of Capri, SW of Gellhorn Raceway, no marker, walk up to the belly; nod to Florence, Oregon 1970) + WhatifJulia Twitch clip 5 days old -> TT-051.
+- Stranger Things cave / Max's cave in Manifest Canyon (Gfinity 17 Dec + games.gg 20 Dec agree: crack in the red rock north of Port Gellhorn, bike, tally marks, purple Chrissie card, flickering 'Upside Down' light) -> guide idea, needs footage; heavily covered already.
+- Jurassic Park eggs (Vandal: T-Rex junk sculpture NE of Dawson Dam, Dino Golf, 'RAWWRR' Explorer-style car in Millport, fossil footprints, mosasaur skeleton) -> idea, needs a 2nd source + footage (dinosaur Short 479K).
+- 'CONSUME' neon signs flashing a They Live message (IMDb/cut.pro) -> idea, needs footage + 2 sources.
+- Skipped: ER doctors vs hospital violence (Forbes; violence topic), PC ports/mods (not our audience), SixM/'mark January' speculation, cat house (dead body inside), DVAU zombie-cat stream clips (dark, burned captions, a dog fight).
+Today:
+- TT-051 GUIDE #23 'GTA 6 Secret #23: the whale that explodes when you get close 💥' -> 21:30 IST 28 Dec (16:00 UTC; 27 Dec and 28 Dec 05:30 are taken by TT-049/TT-050 under the 2-a-day cap). QUEUED. 13.1 s: burst (frame 1) -> torn whale from the dunes ('Oregon, 1970') -> the walk up the beach, which runs into frame 1. Chip 'WOULD YOU GET CLOSE?'. Footage WhatifJulia.
+Experiment: real-world history hook (Oregon 1970 dynamite whale) on an animal secret, 13 s loop. Success = 1,500+ views at 24 h and 90%+ viewed.
+For the 27 Dec AFTERNOON run (14:43): check the uploads playlist first - the 13:50 follow-up should already have uploaded TT-049/050/051. If not, upload them (after 13:30 IST). 27 Dec and 28 Dec are then full (cap 2/day). Build 1-2 bank guides (Stranger Things cave, T-Rex sculpture or ghost cat if footage turns up).
+
 ## 2026-12-27 morning (the 26 Dec 14:43 IST AFTERNOON firing, fired ~17 h late at 07:58 IST 27 Dec -> run as the MORNING run; Mac online) - 0 uploads verified (Zapier YouTube upload 429 x4); TT-049 + TT-050 QUEUED in queue-20261227.json
 Missed runs: no run between 25 Dec 01:13 IST and now (25 Dec morning + afternoon, 26 Dec morning + afternoon). Nothing went out 24 Dec 05:30 -> now.
 Channel: 43,331 views (+266 since 25 Dec 01:15 - about 130 a day with no new video), 7 subscribers (0.16 per 1,000 views). Gap, not a stall.

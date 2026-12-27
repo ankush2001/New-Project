@@ -62,5 +62,37 @@
   "after_upload": "no playlist add (news); log youtu.be link in log.md + scoreboard.csv (TT-050 row says queued)",
   "first_comment": "Did you buy GTA 6 at launch or get it for Christmas? 👇 Every GTA 6 secret we've found so far: https://www.youtube.com/playlist?list=PLfnpr5tx7Dbs",
   "qa": "whisper on the final matches the 4-line script; streamer audio ducked 0.15 (only words: 'You're not mean to do that'); crops 551x980 at y=100, x 622-1233 (facecam, chat, minimap, top HUD icon out); frame 1 = seaplane over the Vice City skyline at dusk, last shot (src 7.4-10.0) runs straight into frame 1 (src 10.0); parachute shots seen from behind/above, no body framing"
+ },
+ {
+  "id": "TT-051",
+  "order": 3,
+  "status": "QUEUED - built 27 Dec 09:43 morning run; upload after 13:30 IST (Zapier 429 before). Check the uploads playlist for this title first.",
+  "format": "guide",
+  "secret": 23,
+  "pillar": "animals / easter-eggs / real-world reference",
+  "video": "https://raw.githubusercontent.com/ankush2001/New-Project/073a5df6ab33d127c4fb09421ec22106864d5955/GUIDE-whale.mp4",
+  "video_alt": "https://cdn.jsdelivr.net/gh/ankush2001/New-Project@073a5df6ab33d127c4fb09421ec22106864d5955/GUIDE-whale.mp4",
+  "length_sec": 13.1,
+  "title": "GTA 6 Secret #23: the whale that explodes when you get close 💥",
+  "publish_ist": "2026-12-28 21:30 (if passed: next free slot, 21:30 or 05:30, keep 2 per IST day)",
+  "publish_at": "2026-12-28T16:00:00Z",
+  "tags": [
+   "gta 6",
+   "gta 6 secrets",
+   "gta 6 whale",
+   "exploding whale",
+   "gta 6 easter egg",
+   "capri",
+   "whatifjulia",
+   "theft talk",
+   "shorts"
+  ],
+  "category_id": "20",
+  "default_language": "en",
+  "default_audio_language": "en",
+  "description": "Credit: WhatifJulia (Twitch) https://www.twitch.tv/whatifjulia/clip/ObedientChillySlothPogChamp-wRIjcqs-t6I468Pl\n\nGTA 6 has a beached whale that explodes when you get close.\n1. Go to the beach just north of Capri in South Kelly County, southwest of Gellhorn Raceway.\n2. Head to the far northern tip, where the sand meets Capri Sound. There is no map marker, so set your own waypoint.\n3. Walk up to the whale's belly. No button prompt needed.\nThen it bursts open, and an empty wheelchair is left on the sand.\nIt's a nod to Florence, Oregon in 1970, when a real beached whale was blown up with dynamite.\n\nWould you walk up to it or watch from far away? 👇\n\nSources: GTA BOOM, Hold to Reset (checked 27 Dec 2026). Narration: AI voice.\nFan channel, not affiliated with Rockstar Games. Gameplay credit: WhatifJulia.\nNew GTA 6 secrets and news almost every day - subscribe so you don't miss the next one.\nMore GTA 6 secrets: https://www.youtube.com/playlist?list=PLfnpr5tx7Dbs\n#gta6 #gta6secrets #whale #gta6tips #shorts",
+  "after_upload": "add to playlist PLfnpr5tx7Dbs; log the youtu.be link in log.md + scoreboard.csv (TT-051 row says queued)",
+  "first_comment": "Would you walk up to it or watch from far away? 👇 Every GTA 6 secret we've found so far: https://www.youtube.com/playlist?list=PLfnpr5tx7Dbs",
+  "qa": "whisper on the final matches the 4-line script (GTA [6] marked unsure only); 9:16 crops 607x1080 at x=880 (x=915 for 12.1-16.4) keep Lucia (x<880), facecam + chat (x>=1524), HUD and counter out; frame 1 = whale bursting (src 6.7), cut 7.55-8.2 where the camera pans off the wound; last shot (approach, src 0.6-6.7) runs straight into frame 1; streamer audio ducked 0.15 (only 'my god' in range; 'holy s***' at 22 s and contraband talk at 27 s+ are outside the used ranges); cocaine loot left out of the script and description; gore kept to the wound and sand stains, no close-up of the insides"
  }
 ]

@@ -55,3 +55,5 @@
 | 2026-12-25 | aikobliss | https://www.twitch.tv/aikobliss/clip/DrabTameFinchNerfRedBlaster-NeZPnlp4bViTqdd7 (clips20261225/aiko4.mp4) | 0-60 | rural cemetery scanned with binoculars, teddy bear on a grave at the end - maybe the pet cemetery; Lucia in tight white clothes from behind, crop scenery only | check facts |
 | 2026-12-25 | aikobliss | https://www.twitch.tv/aikobliss/clip/KawaiiHelplessPigeonPraiseIt-cWPNj6C5uGHrJF8G (clips20261225/aiko6.mp4) | see mk_rec_v.sh | TT-050 NEWS biggest US launch (seaplane + parachute over Vice City) | QUEUED (queue-20261227.json, 05:30 IST 28 Dec) |
 | 2026-12-27 | aryssa614 | https://www.twitch.tv/aryssa614/clip/SmellyObliqueSoybeanBudBlast-fKwJ4PuJK6TA3Lkc (clips20261227/ary_xmas.mp4) | 56-60 | Christmas House + Santa poodle - body framing in almost every shot; only the poodle close-up might work | maybe |
+| 2026-12-27 | WhatifJulia | https://www.twitch.tv/whatifjulia/clip/ObedientChillySlothPogChamp-wRIjcqs-t6I468Pl (clips20261227b/julia_whale.mp4) | see mk_whale_v.sh | TT-051 GUIDE exploding whale #23 (keep for a long video) | QUEUED (queue-20261227.json, 21:30 IST 28 Dec) |
+

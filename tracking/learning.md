@@ -66,3 +66,5 @@
 
 - 27 Dec: Zapier YouTube uploads fail with 429 before the 13:30 IST quota reset (25 Dec 02:00 and 27 Dec 08:00 IST) and worked after it (23 Dec 14:55) - upload in the afternoon run, build + queue in the morning.
 - 27 Dec: retention is solved (orca 88%, chihuahua 96%) but views still stop at ~1,200 - topic/frame-1 reach is the lever, plus not missing days (no video = ~130 views/day).
+- 27 Dec: the Zapier upload throttle lasts all morning IST (08:00-09:45 refused); morning runs should build + queue and leave a follow-up for just after 13:30 IST. Category clip titles rarely name the secret, but a 30 s clip titled with the thing itself ('Whale Explosion') turned a 3-week-old idea into a guide in one run - search the 7 d page for nouns from the ideas list.
+
