@@ -22,6 +22,24 @@ Ankush asked on 23 Dec to improve and restart this task. Where the task prompt h
 12. FIRST RUN AFTER THE GAP: check news and finds since 13 Dec, not only the last 48 h, and re-check that older banked facts still hold after any game update. Start with the strongest non-gamer hook. Ideas with demand: Tommy Vercetti's grave (630K Short), Scoop containers (1.26M), exploding whale (facts checked 5 Dec). Each still needs footage and 2 sources checked that day.
 13. REPORT: put missed runs and the Mac's state in the first line.
 
+## 2026-12-27 morning (the 26 Dec 14:43 IST AFTERNOON firing, fired ~17 h late at 07:58 IST 27 Dec -> run as the MORNING run; Mac online) - 0 uploads verified (Zapier YouTube upload 429 x4); TT-049 + TT-050 QUEUED in queue-20261227.json
+Missed runs: no run between 25 Dec 01:13 IST and now (25 Dec morning + afternoon, 26 Dec morning + afternoon). Nothing went out 24 Dec 05:30 -> now.
+Channel: 43,331 views (+266 since 25 Dec 01:15 - about 130 a day with no new video), 7 subscribers (0.16 per 1,000 views). Gap, not a stall.
+Last experiments: TT-047 orca twist-tease -> 1,223 views / 88.3% viewed / 1 comment (ours) = MISS on views (target 1,500), hit on retention. TT-048 chihuahua 13.1 s -> 1,196 / 95.8% = MISS on views, hit on retention. Every guide/news still stops at ~1,200 after the first push, whatever the retention.
+UPLOAD FINDING: Zapier youtube_upload_video returns "429 Too Many Requests" before the 13:30 IST quota reset (25 Dec 02:00-02:25 IST x5, 27 Dec 08:00-08:45 IST x4) and worked right after it (23 Dec 14:55). Likely Zapier's shared YouTube project running out of quota late in the Pacific day. RULE: upload after 13:30 IST (afternoon run); morning runs build + queue. A retry task could not be created (needs Ankush's approval in chat).
+News and community (Google News RSS 2-3 d):
+- Circana: GTA 6 = biggest video game launch in US history in dollar sales; US spending record $7.1B in November (+31%). GamesBeat + The Next Web (17 Dec; The Hype Magazine 25-26 Dec, GTA BOOM, gaming.net) -> TT-050.
+- Bulletproof cars everywhere (VICE 'Batmobile', SVG, Insider Gaming) = strong how-to demand; needs footage.
+- Pet Sematary / ghost cat Gomez (KeenGamer steps: ghost cat twice in Grayson, Benson Real Estate after 9 PM, follow the cat to the cemetery off SR-73 south of Grayson, light the last candle at night; Mobalytics, Hold to Reset, games.gg, Dexerto) = guide with 2+ sources; still no footage (aikobliss aiko4 cemetery is a churchyard by a road, not the woods clearing - not used).
+- Ghost ship cursed knife (Polygon), Vicki's secret dance (VICE), Snapmatic legendary animals (Insider Gaming), 'got GTA 6 for Christmas' starter guides (ComicBook, Beebom) = new-player demand this week.
+- Skipped: SixM trademark (rumour), VODKA PC port shutdown (not our audience), 'mark January 4/15/19' (speculation), vignette setting (datamined/'catch'), actor death threats.
+Twitch scouted: GTA VI 7 d page (~80 clips) + 7 d Clips tabs of fuzhpuzy, lunity, aryssa614, samwitch, catsen. Downloaded 11 in clips20261227; nothing passed for a guide (see log.md).
+Today:
+- TT-049 GUIDE #22 'GTA 6 Secret #22: steal the Christmas boat from Key Lento 🎄' -> 21:30 IST 27 Dec (11 AM New York, holiday week; the boat is a permanent part of the Christmas House). QUEUED.
+- TT-050 NEWS 'GTA 6 just became the biggest game launch in US history 💰' -> 05:30 IST 28 Dec (7 PM New York). QUEUED. 17.4 s: seaplane over the Vice City skyline at dusk (frame 1) -> parachute over the bay -> top-down over the islands -> parachute facing the skyline -> the plane again, which runs into frame 1. Chip 'DID YOU BUY IT?'. Footage aikobliss (aiko6).
+Experiment: record news with a non-gamer money hook (biggest launch in US history) at US prime time. Success = 1,500+ views at 24 h (beats GOTY news 1,496) and 85%+ viewed.
+For the 27 Dec AFTERNOON run (14:43): FIRST upload TT-049 and TT-050 from queue-20261227.json (after the 13:30 IST reset; check the playlist for the titles first; add TT-049 to playlist PLfnpr5tx7Dbs). That fills 27 Dec (21:30) and 28 Dec (05:30), so 28 Dec has 1 slot left (21:30 28 Dec). Then build + bank a guide: bulletproof car or ghost cat if footage turns up (search Clips tabs for 'bulletproof', 'batmobile', 'armored', 'cat', 'cemetery', 'candle', 'ghost ship').
+
 ## 2026-12-25 run (the 24 Dec 14:43 IST AFTERNOON run, fired ~10.5 h late at 01:13 IST 25 Dec; Mac online) - 0 uploads (YouTube upload THROTTLED; TT-049 queued for 21:30 IST 25 Dec); NO 24 Dec morning run
 Channel: 43,065 views (+2,172 since 40,893 on 23 Dec 14:45), 7 subscribers (0.16 per 1,000 views). Not stalled.
 Last experiments: TT-047 orca twist-tease (target 1,500 / 85% / 1 comment) -> 1,194 views at ~33 h, 0 comments = MISS. TT-048 chihuahua 13.1 s (target 1,500 / 95%) -> 937 at ~25 h = MISS on views (analytics rows not in yet for % viewed). Both stopped after the usual first push (~1,000-1,200).

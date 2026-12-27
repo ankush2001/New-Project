@@ -63,3 +63,6 @@
 
 - 25 Dec: title-search the 30-day top Clips of ~80 streamers at once (first page only) - it found the Christmas boat clip that the category pages never showed. Clip titles rarely name the secret; chat lines in the frame ('you stole the christmas boat?') confirm what it is.
 - 25 Dec: youtube_upload_video can refuse with 429 then 'throttled without retry' even 34 h after the last upload; changing the file host does not help - queue it and retry after 13:30 IST.
+
+- 27 Dec: Zapier YouTube uploads fail with 429 before the 13:30 IST quota reset (25 Dec 02:00 and 27 Dec 08:00 IST) and worked after it (23 Dec 14:55) - upload in the afternoon run, build + queue in the morning.
+- 27 Dec: retention is solved (orca 88%, chihuahua 96%) but views still stop at ~1,200 - topic/frame-1 reach is the lever, plus not missing days (no video = ~130 views/day).
