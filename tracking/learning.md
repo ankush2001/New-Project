@@ -70,3 +70,6 @@
 
 - 27 Dec afternoon: old banked footage can unlock a guide once the facts catch up (Cohh tiger clip from 28 Nov was dropped for "no matching facts"; games.gg now explains the location differences = random encounter). Re-check bank.md footage against new guide articles before scouting from zero.
 - 27 Dec: TT-052 is the shortest guide yet (10.2 s, payoff-first pounce, loop). Compare its 24 h views and % viewed with the 13 s whale/chihuahua guides.
+
+- 28 Dec morning: the Zapier upload throttle hit again at 10:14 IST (429) - build + queue in the morning, upload in the 14:43 run. Twitch's gql user-clips query (run from the twitch.tv page) lists 30-day clip titles for ~170 streamers in one call; titles that name an action ('how to steal from a money truck:') map straight onto how-to articles.
+- 28 Dec: when no guide footage exists, a stat-news Short with a question chip ('HAVE YOU FINISHED IT?') is the fallback; it tests whether a self-answer question gets our first real comments.
