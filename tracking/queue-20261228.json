@@ -2,7 +2,7 @@
  {
   "id": "TT-053",
   "order": 1,
-  "status": "QUEUED 28 Dec ~10:15 IST - upload refused at 10:14 IST (429 Too Many Requests, the usual morning Zapier throttle). The 14:43 afternoon run uploads it (check the uploads playlist for the title first).",
+  "status": "UPLOADED 28 Dec ~14:50 IST: https://youtu.be/Vu-pp_Pd4Tw private, publishAt 2026-12-29T16:00:00Z (21:30 IST 29 Dec)",
   "format": "news",
   "secret": null,
   "pillar": "news / player stats",
@@ -34,7 +34,7 @@
  {
   "id": "TT-054",
   "order": 2,
-  "status": "QUEUED 28 Dec ~10:30 IST (built in the morning run; not uploaded because the morning Zapier throttle refused TT-053 at 10:14). The 14:43 afternoon run uploads it after TT-053 (check the uploads playlist for the title first), then adds it to playlist PLfnpr5tx7Dbs.",
+  "status": "UPLOADED 28 Dec ~14:52 IST: https://youtu.be/GDymolfLGSQ private, publishAt 2026-12-30T00:00:00Z (05:30 IST 30 Dec); playlist PLfnpr5tx7Dbs position 25",
   "format": "guide",
   "secret": 25,
   "pillar": "money / vehicles / how-to",
@@ -62,5 +62,37 @@
   "after_upload": "add to playlist PLfnpr5tx7Dbs; log the youtu.be link in log.md + scoreboard.csv (TT-054 row says queued)",
   "first_comment": "Would you rob the money truck or play it safe? 👇 Every GTA 6 secret we've found so far: https://www.youtube.com/playlist?list=PLfnpr5tx7Dbs",
   "qa": "whisper on the final matches the 3-line script; streamer line 'To explode the van, I think we're just left with no choice' ducked 0.15; burned NPC subtitle with a swear (src 37.1-38.7) cropped out (506x900 crop, y<900) and that window muted; crops 607x1080 at x=560/600 keep the facecam, HUD and Lucia (body framing) out; frame 1 = fireball on the truck's back doors, last shot (src 32.0-36.3, sticky bomb thrown) runs straight into frame 1 (src 36.3); no people hurt on screen, carjacking part of the clip cut"
+ },
+ {
+  "id": "TT-055",
+  "order": 3,
+  "status": "BANKED 28 Dec ~15:00 IST (afternoon run). Next free slot 21:30 IST 30 Dec is >48 h ahead (standing rule 4), so not uploaded. The 29 Dec AFTERNOON run (after 13:30 IST) uploads it: check the uploads playlist for the title first, then add it to playlist PLfnpr5tx7Dbs.",
+  "format": "guide",
+  "secret": 26,
+  "pillar": "creatures / easter eggs",
+  "video": "https://raw.githubusercontent.com/ankush2001/New-Project/03c4540e7aaa8ec5edfb10b5501aead7a8f9e1c7/GUIDE-crab.mp4",
+  "video_alt": "https://cdn.jsdelivr.net/gh/ankush2001/New-Project@03c4540e7aaa8ec5edfb10b5501aead7a8f9e1c7/GUIDE-crab.mp4",
+  "length_sec": 11.1,
+  "title": "GTA 6 Secret #26: the giant mutant crab hiding in a swamp lab 🦀",
+  "publish_ist": "2026-12-30 21:30 (30 Dec = TT-054 05:30 + this = cap full); if passed: next free slot 21:30 or 05:30, keep 2 per IST day",
+  "publish_at": "2026-12-30T16:00:00Z",
+  "tags": [
+   "gta 6",
+   "gta 6 secrets",
+   "gta 6 giant crab",
+   "gta 6 karkinos",
+   "gta 6 easter egg",
+   "pelican valley",
+   "tommiimichelle",
+   "theft talk",
+   "shorts"
+  ],
+  "category_id": "20",
+  "default_language": "en",
+  "default_audio_language": "en",
+  "description": "Credit: TommiiMichelle (Twitch) https://www.twitch.tv/tommiimichelle/clip/CautiousGleamingStorkPeteZaroll-N4Lj5vPAj2o7Jg4Z\n\nA giant mutant crab called Karkinos is hiding in an abandoned research outpost in the Pelican Valley swamp.\n1. Take a boat to the fenced outpost in the middle of the Pelican Valley marsh (watch out for gators).\n2. Turn on the power at the breaker box on the back of the main building.\n3. Find the word CLEAVES scratched into the bedroom floor and use it as the PC password.\nThen close the computer - the crab drops from above and pins you. Break free and it runs. The lab clipboard's success specimen 0036 doubled gives the safe code 0072, and the note inside opens the boathouse (0212) with a unique Crabshack VF5 SMG and a jet ski.\n\nWould you go into that lab alone? 👇\n\nSources: KeenGamer, VGC (checked 28 Dec 2026). Narration: AI voice.\nFan channel, not affiliated with Rockstar Games. Gameplay credit: TommiiMichelle.\nNew GTA 6 secrets and news almost every day - subscribe so you don't miss the next one.\nMore GTA 6 secrets: https://www.youtube.com/playlist?list=PLfnpr5tx7Dbs\n#gta6 #gta6secrets #giantcrab #gta6tips #shorts",
+  "after_upload": "add to playlist PLfnpr5tx7Dbs; log the youtu.be link in log.md + scoreboard.csv (TT-055 row says queued)",
+  "first_comment": "Would you go into that swamp lab alone? 👇 Every GTA 6 secret we've found so far: https://www.youtube.com/playlist?list=PLfnpr5tx7Dbs",
+  "qa": "whisper on the final matches the 3-line script (CLEAVES heard as 'claves'); streamer audio ducked 0.15, none of her lines are clear in the kept windows; 529x940 crops at x=360/500/420 keep the facecam (x>1390) and burned stream captions (y>980, incl. 'Oh hell no' and a swear at ~22 s) out; frame 1 = the crab's orange eye and teeth over Jason (src 13.45), last shot (src 5.6-10.2: Jason looks up, crab in the rafters, drops on him) runs into frame 1; animal attacks the player only, no blood"
  }
 ]

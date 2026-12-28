@@ -525,3 +525,15 @@ Learn: channel Shorts median (>24 h old) = 35 views; 3x = 105. Above it: TT-001 
 - Cap: 28 Dec = TT-050 + TT-051 (full); 29 Dec = TT-052 + TT-053 (full once uploaded); 30 Dec = TT-054 05:30 + 21:30 free.
 - Instagram: no InstagramBusinessCLIAPI connection - skipped. Long video: skipped (standing rule 6).
 - Quota (27 Dec quota day, resets 13:30 IST): 2 search.list, 2 comments, small reads, 1 refused upload.
+
+## 2026-12-28 ~14:43 IST (scheduled AFTERNOON firing, on time; Mac online)
+- Run lock taken (GO). Channel viewCount 44,503 at ~14:47 IST (+1,129 since 09:50), 7 subscribers (0.16 per 1,000 views). TT-049 1,125 views, TT-050 961.
+- UPLOADED TT-053 NEWS "Almost 90% of GTA 6 players still haven't beaten the story 🤯" - private, publishAt 2026-12-29T16:00:00Z (21:30 IST 29 Dec) - https://youtu.be/Vu-pp_Pd4Tw (from queue-20261228.json; first try worked ~14:50 IST).
+- UPLOADED TT-054 GUIDE #25 "GTA 6 Secret #25: how to rob the armored money truck 💰" - private, publishAt 2026-12-30T00:00:00Z (05:30 IST 30 Dec) - https://youtu.be/GDymolfLGSQ. Playlist PLfnpr5tx7Dbs position 25.
+- Research: 1 search.list ('gta 6 easter egg' Shorts since 26 Dec) + videos stats; Google News RSS x6 from the Mac; WebSearch (Buckskin Swamp sign, Michael's boat, giant crab).
+- Scouted: Twitch gql user clips for 163 streamers (3,642 GTA VI clips, keyword filter). Downloaded in clips20261228b: lun_treasure, queen_treasure, dv_ghost1, dv_ghost2, kuro_michael (all rejected, see plan.md), tommi_crab (USED).
+- BUILT TT-055 GUIDE #26 "GTA 6 Secret #26: the giant mutant crab hiding in a swamp lab 🦀" (11.1 s, 1080x1920 60 fps). Facts: KeenGamer (2 Dec) + VGC (4 Dec) agree: Pelican Valley swamp outpost, power at the breaker on the main building, PC password CLEAVES scratched into the bedroom floor, exit the PC -> Karkinos drops and pins you, break free, it retreats; safe 0072 (double specimen 0036), boathouse 0212 -> Crabshack VF5 SMG + jet ski + marked bills. Left out: cash amounts (sites disagree: ~$10K vs $30K), the body in the boathouse, hunting the crab with a sniper (VGC only). Footage TommiiMichelle https://www.twitch.tv/tommiimichelle/clip/CautiousGleamingStorkPeteZaroll-N4Lj5vPAj2o7Jg4Z keep 13.45-16.35 (frame 1), 1.0-4.6 (PC), 5.6-10.2 (looks up, crab drops = runs into frame 1); crops 529x940. Build: clips20261228b/mk_crab.sh, crab_lines.txt. Whisper matches. Hosted media-20261228 @ 03c4540e7aaa8ec5edfb10b5501aead7a8f9e1c7 (raw 206).
+- BANKED TT-055 in queue-20261228.json for 21:30 IST 30 Dec (more than 48 h ahead, standing rule 4). The 29 Dec afternoon run uploads it.
+- Cap: 28 Dec = TT-050 + TT-051; 29 Dec = TT-052 + TT-053; 30 Dec = TT-054 05:30 + TT-055 21:30 (banked).
+- First comments: none due (nothing went public since the morning run; TT-051 goes public 21:30 IST tonight). Instagram: no InstagramBusinessCLIAPI connection - skipped. Long video: skipped (standing rule 6).
+- Quota (28 Dec quota day from 13:30 IST): 2 uploads, 1 playlist insert, 1 search.list, small reads (~3,400 units).

@@ -73,3 +73,4 @@
 
 - 28 Dec morning: the Zapier upload throttle hit again at 10:14 IST (429) - build + queue in the morning, upload in the 14:43 run. Twitch's gql user-clips query (run from the twitch.tv page) lists 30-day clip titles for ~170 streamers in one call; titles that name an action ('how to steal from a money truck:') map straight onto how-to articles.
 - 28 Dec: when no guide footage exists, a stat-news Short with a question chip ('HAVE YOU FINISHED IT?') is the fallback; it tests whether a self-answer question gets our first real comments.
+- 28 Dec afternoon: uploads worked first try at ~14:50 IST (80 min after the 13:30 reset) - keep uploading only in the afternoon run. Twitch gql clip(slug){videoQualities{sourceURL} playbackAccessToken{signature value}} gives a direct 1080p60 MP4 URL without opening the clip page; small streamers' clips (1 view) avoid repost competition.
