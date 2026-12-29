@@ -550,3 +550,9 @@ Learn: channel Shorts median (>24 h old) = 35 views; 3x = 105. Above it: TT-001 
 - Cap: 29 Dec = TT-052 + TT-053; 30 Dec = TT-054 + TT-055 (banked); 31 Dec = TT-056 05:30 (banked) + 21:30 free.
 - Instagram: no InstagramBusinessCLIAPI connection known - skipped. Long video: skipped (standing rule 6).
 - Quota (28 Dec quota day, resets 13:30 IST): reads, 1 search.list, 2 comments, 1 refused upload.
+
+## 2026-12-29 ~14:43 IST (scheduled AFTERNOON firing, on time; Mac online)
+- Run lock taken (GO). Channel viewCount 46,777 at ~14:44 IST (+1,285 since 45,492 at 09:47 IST), 7 subscribers (0.15 per 1,000 views). TT-051 whale 1,355 / 24 likes (~17 h), TT-052 tiger 526 / 3 likes (~9 h), TT-050 1,062, TT-049 1,126.
+- UPLOADED TT-055 GUIDE #26 "GTA 6 Secret #26: the giant mutant crab hiding in a swamp lab 🦀" - private, publishAt 2026-12-30T16:00:00Z (21:30 IST 30 Dec) - https://youtu.be/-rMai2o87z8 (first try worked ~14:46 IST). Playlist PLfnpr5tx7Dbs position 26.
+- UPLOADED TT-056 GUIDE #27 "GTA 6 Secret #27: the side quest that turns you into a frog 🐸" - private, publishAt 2026-12-31T00:00:00Z (05:30 IST 31 Dec) - https://youtu.be/RBjWd99P1cE. Playlist position 27.
+- First comments: none due (nothing went public since the morning run; TT-053 goes public 21:30 IST tonight).
