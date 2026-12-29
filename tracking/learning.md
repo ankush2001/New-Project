@@ -76,3 +76,6 @@
 - 28 Dec afternoon: uploads worked first try at ~14:50 IST (80 min after the 13:30 reset) - keep uploading only in the afternoon run. Twitch gql clip(slug){videoQualities{sourceURL} playbackAccessToken{signature value}} gives a direct 1080p60 MP4 URL without opening the clip page; small streamers' clips (1 view) avoid repost competition.
 - 29 Dec morning: Twitch gql works straight from the Mac shell with the public web Client-Id (user clips, clip videoQualities + playbackAccessToken) - gqlscout.py/dl.py in clips20261229 replace browser scouting; game(slug:"grand-theft-auto-vi") works, game(name:) returns null. Burned NPC subtitles sit at y~945-970 of 1080: a 520x920 crop at y=0 keeps them out.
 - 29 Dec morning: guide sites can disagree on who can play a quest (Lucia-only vs both) - check the character claim on 2 sites before putting it in a narrator line; TT-051 got the channel's first real viewer comment (a correction about whale gas) - science/real-world hooks invite comments.
+
+- 29 Dec afternoon: uploads after the 13:30 IST reset keep working first try (4th day in a row) while morning tries 429 - keep uploads in the afternoon run.
+- 29 Dec: the burned game subtitle sits at y 965-987 and the compass HUD at y 45-72 in 1080p Twitch clips - a 497x884 crop at y=76 clears both; check a crop strip at y 930-1000 before rendering.

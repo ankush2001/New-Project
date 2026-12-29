@@ -31,5 +31,38 @@
   "after_upload": "add to playlist PLfnpr5tx7Dbs; log the youtu.be link in log.md + scoreboard.csv (TT-056 row says queued)",
   "first_comment": "Would you rather be the frog or the fly? 👇 Every GTA 6 secret we've found so far: https://www.youtube.com/playlist?list=PLfnpr5tx7Dbs",
   "qa": "whisper on the final matches the 3-line script (narrator) and the streamer line 'Wait, am I playing as a frog?' is clear at full volume (checked on a cut of 2.9-5.9 s); crops 520x920 at y=0 keep the facecam (x>1390) and the burned NPC subtitles (y~945-970) out; frame 1 = the giant toad sitting on Lucia facing the camera, last shot = Lucia passed out as the toad leaps in (src 6.6-10.0), runs straight into frame 1 (src 9.95); the yellow flash (src 12.6-14) and the part where Lucia's body lies on the shack floor (src 24+) are cut; no blood, no people or animals hurt on screen. Chip 'DID YOU KNOW THIS?' (no emoji - the chip font has none)."
+ },
+ {
+  "id": "TT-057",
+  "order": 2,
+  "status": "BANKED 29 Dec ~15:25 IST (afternoon run). Slot 21:30 IST 31 Dec is ~54 h ahead (>48 h, standing rule 4). The 30 Dec AFTERNOON run (after 13:30 IST) uploads it: check the uploads playlist for the title first, then add it to playlist PLfnpr5tx7Dbs.",
+  "format": "guide",
+  "secret": 28,
+  "pillar": "mystery / hidden places",
+  "video": "https://raw.githubusercontent.com/ankush2001/New-Project/media-20261229/GUIDE-ghostpit.mp4",
+  "video_alt": "https://raw.githubusercontent.com/ankush2001/New-Project/caf88a1ecb58eac3cfde3e3a2495b2d74be0432f/GUIDE-ghostpit.mp4",
+  "length_sec": 11.9,
+  "title": "GTA 6 Secret #28: the ghost waiting at the bottom of a pit 👻",
+  "publish_ist": "2026-12-31 21:30 (11 AM New York, New Year's Eve; 31 Dec = TT-056 05:30 + this = cap full); if passed: next free slot 21:30 or 05:30, keep 2 per IST day",
+  "publish_at": "2026-12-31T16:00:00Z",
+  "tags": [
+   "gta 6",
+   "gta 6 secrets",
+   "gta 6 ghost",
+   "gta 6 easter egg",
+   "gta 6 cave",
+   "dawson dam",
+   "gta 6 creepy",
+   "darkviperau",
+   "theft talk",
+   "shorts"
+  ],
+  "category_id": "20",
+  "default_language": "en",
+  "default_audio_language": "en",
+  "description": "Credit: DarkViperAU (Twitch) https://www.twitch.tv/darkviperau/clip/SullenCrypticWoodcockAsianGlow-lM8zIw5sHcErDRmq\n\nA ghost is waiting at the bottom of a pit in a cave in GTA 6.\n1. Head north from Dawson Dam in Lummox County and go into the cave in the hillside.\n2. Follow the green lights deeper inside (a flashlight helps, it is very dark).\n3. Stand at the giant pit and look down into it for a while.\nThen a voice whispers \"Come... join me\", a ghost appears next to you and pulls you into the pit. There is no reward, so save first.\n\nWould you have looked down? 👇\n\nSources: GamerHour, Zero1Gaming (checked 29 Dec 2026). Narration: AI voice.\nFan channel, not affiliated with Rockstar Games. Gameplay credit: DarkViperAU.\nNew GTA 6 secrets and news almost every day - subscribe so you don't miss the next one.\nMore GTA 6 secrets: https://www.youtube.com/playlist?list=PLfnpr5tx7Dbs\n#gta6 #gta6secrets #ghost #gta6tips #shorts",
+  "after_upload": "add to playlist PLfnpr5tx7Dbs; log the youtu.be link in log.md + scoreboard.csv (TT-057 row says queued)",
+  "first_comment": "Be honest: would you have looked down that pit? 👇 Every GTA 6 secret we've found so far: https://www.youtube.com/playlist?list=PLfnpr5tx7Dbs",
+  "qa": "whisper on the final matches the 4-line script; streamer audio ducked 0.15 (his swear is at src 42.8, outside the kept windows); crops 497x884 at y=76 keep the compass HUD (y<72), facecam + chat (x>1555), minimap and the burned ghost subtitle (y 965-987) out; frame 1 = the ghost dragging Lucia down the pit (src 32.6), last shot = ghost crouched beside her (src 28.9-30.3) runs into frame 1; the crawling close shots (src 30.3-32.6) and the Wasted screen are cut; no blood, only the player is hurt (supernatural)"
  }
 ]

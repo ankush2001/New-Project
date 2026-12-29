@@ -22,6 +22,21 @@ Ankush asked on 23 Dec to improve and restart this task. Where the task prompt h
 12. FIRST RUN AFTER THE GAP: check news and finds since 13 Dec, not only the last 48 h, and re-check that older banked facts still hold after any game update. Start with the strongest non-gamer hook. Ideas with demand: Tommy Vercetti's grave (630K Short), Scoop containers (1.26M), exploding whale (facts checked 5 Dec). Each still needs footage and 2 sources checked that day.
 13. REPORT: put missed runs and the Mac's state in the first line.
 
+## 2026-12-29 afternoon (14:43 IST scheduled AFTERNOON firing, on time; Mac online) - TT-055 + TT-056 UPLOADED; TT-057 GUIDE #28 built + BANKED (21:30 IST 31 Dec)
+Run lock GO. Channel 46,777 views at ~14:44 IST (+1,285 since 09:47 IST), 7 subscribers (0.15 per 1,000 views). Not stalled.
+Uploads worked first try (~14:46-14:48 IST, 75 min after the 13:30 reset - the afternoon window keeps working, the morning one 429s): TT-055 crab https://youtu.be/-rMai2o87z8 (21:30 IST 30 Dec, playlist 26), TT-056 frog https://youtu.be/RBjWd99P1cE (05:30 IST 31 Dec, playlist 27).
+Last 24 h: TT-051 whale 1,355 / 24 likes (~17 h, flattening near the usual ~1,300 cap; 1,500 target likely missed), TT-052 tiger 526 / 3 likes (~9 h, slow). Analytics rows still lag (orca 88.6%, chihuahua 96.2%).
+News and community (Google News RSS x6 from the Mac + WebSearch):
+- Ghost in the pit, cave north of Dawson Dam (GamerHour 25 Nov, Zero1Gaming 27 Dec, GTA HUB 28 Nov jump-scare roundup; X post 'do not look down the hole') - fresh 27-28 Dec coverage, only 1 small YouTube Short on it ('Lucia Found Something Creepy Inside This GTA 6 Cave') -> TT-057.
+- 'Shoot the toilets for extra cash' (TheGamer + GamePro.de + VGTimes: loot under toilet tank lids, partly drugs) -> good non-gamer hook, needs footage; leave the drugs out.
+- Christine '59 Devanity in a red garage at Butter Collins' farm, North Leonard County, plate P05 ESD (theClick 9 Dec + Dexerto wiki + DreadCentral) -> needs footage (no clip titles match).
+- Actor likeness lawsuit (TMZ, IGN, Parade, Kotaku) and vignette-setting datamine (Forbes, ScreenRant, Mashable) - skipped again (legal claim / unconfirmed). 'New Year's Eve treat' (Yahoo) - no second source found.
+- 1 search.list ('gta 6 ghost hole cave' Shorts since 20 Nov): creepy-island/haunted-car Shorts dominate; no big Short on the pit ghost.
+Today:
+- TT-057 GUIDE #28 'GTA 6 Secret #28: the ghost waiting at the bottom of a pit 👻' -> BANKED for 21:30 IST 31 Dec (11 AM New York, New Year's Eve; >48 h ahead). 11.9 s: frame 1 = the ghost dragging Lucia down the dark pit, green-lit cave walk (north of Dawson Dam), stare into the pit (Step 2), ghost crouched beside her (The twist) = runs into frame 1. Chip 'WOULD YOU LOOK DOWN?'. Footage DarkViperAU (12 Dec clip, 68 Twitch views). Facts GamerHour + Zero1Gaming.
+Experiment: a horror jump-scare guide (supernatural, not an animal) with a 4-line narration and no streamer line. Success = 1,500+ views at 24 h and 100%+ viewed.
+For the next runs: THE 30 Dec AFTERNOON run uploads TT-057 (queue-20261229.json, 21:30 IST 31 Dec) + playlist. Then 1 Jan 05:30 and 21:30 are free - the 30 Dec morning run should build 2 guides (ideas with facts: toilet-tank loot, Christine car, clown elevator, ghost ship, ghost cat - all still need footage). First comments due: TT-053 (public 21:30 IST tonight) and TT-054 (05:30 IST 30 Dec) -> the 30 Dec morning run posts both.
+
 ## 2026-12-29 morning (09:43 IST scheduled MORNING firing, on time; Mac online) - TT-056 GUIDE #27 built + BANKED (05:30 IST 31 Dec); TT-055 upload refused (429)
 Run lock GO. Channel 45,492 views at ~09:47 IST (+989 since 14:47 IST 28 Dec), 7 subscribers (0.15 per 1,000 views). Not stalled.
 Last 24 h: TT-051 exploding whale 1,323 views / 24 likes in ~12 h (best of the week so far; target was 1,500 at 24 h - on track) + the channel's first real viewer comment (a correction about whale gas). TT-052 tiger 348 in ~4 h. TT-050 record news 989 (MISS on the 1,500 target, ~30 h). Analytics 22-29 Dec rows: orca 1,226 / 88.6%, chihuahua 1,196 / 96.2% (the newer ones have no rows yet). Retention stays high on the loops; the first push still caps views.
