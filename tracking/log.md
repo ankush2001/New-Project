@@ -537,3 +537,16 @@ Learn: channel Shorts median (>24 h old) = 35 views; 3x = 105. Above it: TT-001 
 - Cap: 28 Dec = TT-050 + TT-051; 29 Dec = TT-052 + TT-053; 30 Dec = TT-054 05:30 + TT-055 21:30 (banked).
 - First comments: none due (nothing went public since the morning run; TT-051 goes public 21:30 IST tonight). Instagram: no InstagramBusinessCLIAPI connection - skipped. Long video: skipped (standing rule 6).
 - Quota (28 Dec quota day from 13:30 IST): 2 uploads, 1 playlist insert, 1 search.list, small reads (~3,400 units).
+
+## 2026-12-29 ~09:43 IST (scheduled MORNING firing, on time; Mac online)
+- Run lock taken (GO). Channel viewCount 45,492 at ~09:47 IST (+989 since 44,503 at 14:47 IST 28 Dec), 7 subscribers (0.15 per 1,000 views). TT-051 whale 1,323 views / 24 likes in ~12 h (+ first real viewer comment), TT-052 tiger 348 in ~4 h, TT-050 989, TT-049 1,126.
+- First comments posted: TT-051 MyujpX-itwE (UgwhvXUIjXRRR7GFVTJ4AaABAg), TT-052 9rtOLYidfFI (Ugxjaap-6Gj1bDuKrsl4AaABAg). Pin both in Studio.
+- Upload try: TT-055 (queue-20261228.json) at ~09:55 IST -> "429 Too Many Requests" (morning throttle again). Left for the 14:43 run.
+- Research: 1 search.list ('gta 6 frog' Shorts since 20 Nov - no frog-transformation Short exists) + channel/video/analytics reads; Google News RSS x6 from the Mac; WebSearch (Arthur Morgan egg = TT-048 topic, Pennywise clown, snow datamine, actor lawsuit, toad/frog, manatees).
+- Scouted: Twitch gql user clips for 106 streamers (2,316 GTA VI clips, 2 keyword passes). New tools: clips20261229/gqlscout.py (streamer list + keyword filter) and dl.py (name=slug -> 1080p60 MP4 via gql). Downloaded + rejected: nick_elev (NPC punched), ary_creepy + ary_door (body framing / adult toys), mikka_egg (TT-027 topic), jerma_js/ary_js/ohne_js/emiru_js/catsen_scary (violence, nudity, sexual, dark ritual), dv_weird, moist_rare, ary_what, jill_what, cohh_normal, cat_frog, jul_frog, lun_frog, fus_lenny, max_simmons, mikka_catch, dv_float, lun_js1-3, jill_lev1-2, jul_car. Banked: sam_manatee (maybe).
+- BUILT TT-056 GUIDE #27 "GTA 6 Secret #27: the side quest that turns you into a frog 🐸" (12.3 s, 1080x1920 60 fps). Facts: eGamers + theClick + xboxplay.games (see missions.md). Footage Fuzhpuzy https://www.twitch.tv/fuzhpuzy/clip/TubularSpikyKleeMikeHogu-s-Tm0xue2gEDs6aO keep 9.95-12.55 (giant toad = frame 1), 16.25-19.5 (toad on Lucia, streamer 'Wait, am I playing as a frog?' at full volume), 20.3-23.3 (frog hops), 6.6-10.0 (Lucia passed out, toad leaps in = runs into frame 1); crops 520x920 at y=0. Build: clips20261229/mk_frog_v.sh (XA=780) + mk_frog.sh, frog_lines.txt. v1 said 'as Lucia' - removed after theClick said Jason or Lucia (re-rendered). Hosted media-20261229 @ 8e3e80ae14309b0e5430fbdc74bccfe2226cc19b (raw 206).
+- BANKED TT-056 in queue-20261229.json for 05:30 IST 31 Dec. The 14:43 run uploads TT-055 (21:30 IST 30 Dec) then TT-056 (05:30 IST 31 Dec).
+- Only 1 build this run (planned 2): no clean footage found for the clown elevator, manatee lake, treasure sign or Leviathan.
+- Cap: 29 Dec = TT-052 + TT-053; 30 Dec = TT-054 + TT-055 (banked); 31 Dec = TT-056 05:30 (banked) + 21:30 free.
+- Instagram: no InstagramBusinessCLIAPI connection known - skipped. Long video: skipped (standing rule 6).
+- Quota (28 Dec quota day, resets 13:30 IST): reads, 1 search.list, 2 comments, 1 refused upload.

@@ -1,0 +1,35 @@
+[
+ {
+  "id": "TT-056",
+  "order": 1,
+  "status": "BANKED 29 Dec ~10:30 IST (morning run; Zapier upload 429 at 09:55 IST for TT-055, so no upload try for this one). The 29 Dec AFTERNOON run (after 13:30 IST) uploads it AFTER TT-055: check the uploads playlist for the title first, then add it to playlist PLfnpr5tx7Dbs.",
+  "format": "guide",
+  "secret": 27,
+  "pillar": "creatures / side missions",
+  "video": "https://raw.githubusercontent.com/ankush2001/New-Project/8e3e80ae14309b0e5430fbdc74bccfe2226cc19b/GUIDE-frog.mp4",
+  "video_alt": "https://cdn.jsdelivr.net/gh/ankush2001/New-Project@8e3e80ae14309b0e5430fbdc74bccfe2226cc19b/GUIDE-frog.mp4",
+  "length_sec": 12.3,
+  "title": "GTA 6 Secret #27: the side quest that turns you into a frog 🐸",
+  "publish_ist": "2026-12-31 05:30 (7 PM New York 30 Dec; 30 Dec = TT-054 05:30 + TT-055 21:30 = cap full); if passed: next free slot 21:30 or 05:30, keep 2 per IST day",
+  "publish_at": "2026-12-31T00:00:00Z",
+  "tags": [
+   "gta 6",
+   "gta 6 secrets",
+   "gta 6 frog",
+   "gta 6 skunk ape",
+   "gta 6 mr mangrove",
+   "gta 6 kirk",
+   "gta 6 side quest",
+   "fuzhpuzy",
+   "theft talk",
+   "shorts"
+  ],
+  "category_id": "20",
+  "default_language": "en",
+  "default_audio_language": "en",
+  "description": "Credit: Fuzhpuzy (Twitch) https://www.twitch.tv/fuzhpuzy/clip/TubularSpikyKleeMikeHogu-s-Tm0xue2gEDs6aO\n\nGTA 6 has a side quest that turns you into a frog.\n1. Finish Kirk's Search for the Skunk Ape and Search for Tree Effigies quests, then wait a few in-game days for his text.\n2. Meet Kirk at Cottonmouth Lake after dark for his final Skunk Ape quest.\n3. After the hunt, you black out in Mr. Mangrove's shack.\nThen you wake up as a frog. Eat three swarms of flies over the dead animals near the shack and the docks (Focus helps you spot them, and watch out for gators) - and you turn into a fly.\n\nWould you rather be the frog or the fly? 👇\n\nSources: eGamers, theClick, xboxplay.games (checked 29 Dec 2026). Narration: AI voice.\nFan channel, not affiliated with Rockstar Games. Gameplay credit: Fuzhpuzy.\nNew GTA 6 secrets and news almost every day - subscribe so you don't miss the next one.\nMore GTA 6 secrets: https://www.youtube.com/playlist?list=PLfnpr5tx7Dbs\n#gta6 #gta6secrets #frog #gta6tips #shorts",
+  "after_upload": "add to playlist PLfnpr5tx7Dbs; log the youtu.be link in log.md + scoreboard.csv (TT-056 row says queued)",
+  "first_comment": "Would you rather be the frog or the fly? 👇 Every GTA 6 secret we've found so far: https://www.youtube.com/playlist?list=PLfnpr5tx7Dbs",
+  "qa": "whisper on the final matches the 3-line script (narrator) and the streamer line 'Wait, am I playing as a frog?' is clear at full volume (checked on a cut of 2.9-5.9 s); crops 520x920 at y=0 keep the facecam (x>1390) and the burned NPC subtitles (y~945-970) out; frame 1 = the giant toad sitting on Lucia facing the camera, last shot = Lucia passed out as the toad leaps in (src 6.6-10.0), runs straight into frame 1 (src 9.95); the yellow flash (src 12.6-14) and the part where Lucia's body lies on the shack floor (src 24+) are cut; no blood, no people or animals hurt on screen. Chip 'DID YOU KNOW THIS?' (no emoji - the chip font has none)."
+ }
+]
