@@ -1,0 +1,61 @@
+{
+ "duration": 29.64,
+ "voice": "am_michael",
+ "speed": 1.08,
+ "lines": [
+  {
+   "i": 0,
+   "text": "When you get brain freeze, your brain isn't actually freezing.",
+   "start": 0.08,
+   "end": 3.594
+  },
+  {
+   "i": 1,
+   "text": "Something icy hits the roof of your mouth,",
+   "start": 3.794,
+   "end": 5.744
+  },
+  {
+   "i": 2,
+   "text": "and the tiny blood vessels there squeeze shut to save heat.",
+   "start": 6.294,
+   "end": 9.285
+  },
+  {
+   "i": 3,
+   "text": "Then they burst wide open, and warm blood comes flooding back.",
+   "start": 9.485,
+   "end": 13.105
+  },
+  {
+   "i": 4,
+   "text": "That sudden rush sets off the biggest nerve in your face,",
+   "start": 13.305,
+   "end": 16.135
+  },
+  {
+   "i": 5,
+   "text": "and it fires a pain signal straight to your brain.",
+   "start": 16.535,
+   "end": 19.364
+  },
+  {
+   "i": 6,
+   "text": "But your brain gets the address wrong. It thinks the pain is in your forehead.",
+   "start": 19.564,
+   "end": 23.759
+  },
+  {
+   "i": 7,
+   "text": "The fix? Press your tongue to the roof of your mouth and warm it up.",
+   "start": 23.959,
+   "end": 27.563
+  },
+  {
+   "i": 8,
+   "text": "Or, you know, slow down.",
+   "start": 27.763,
+   "end": 28.99
+  }
+ ]
+}

@@ -1,0 +1,61 @@
+{
+ "duration": 35.259,
+ "voice": "am_michael",
+ "speed": 1.08,
+ "lines": [
+  {
+   "i": 0,
+   "text": "When you crack your knuckles, that pop is not your bones.",
+   "start": 0.08,
+   "end": 3.115
+  },
+  {
+   "i": 1,
+   "text": "Inside your finger, two bones meet in a pocket of slippery fluid.",
+   "start": 3.315,
+   "end": 7.241
+  },
+  {
+   "i": 2,
+   "text": "Pull them apart, and the pressure suddenly drops,",
+   "start": 7.441,
+   "end": 10.061
+  },
+  {
+   "i": 3,
+   "text": "until a hollow bubble snaps open inside the joint.",
+   "start": 10.431,
+   "end": 13.385
+  },
+  {
+   "i": 4,
+   "text": "Scientists filmed it in an MRI, and that's the moment it goes pop.",
+   "start": 13.585,
+   "end": 17.773
+  },
+  {
+   "i": 5,
+   "text": "The bubble can hang around for twenty minutes, so you can't crack it again until it's gone.",
+   "start": 17.973,
+   "end": 22.748
+  },
+  {
+   "i": 6,
+   "text": "So does it give you arthritis?",
+   "start": 22.948,
+   "end": 24.628
+  },
+  {
+   "i": 7,
+   "text": "One doctor cracked only his left hand for fifty years, and found no arthritis in either one.",
+   "start": 24.828,
+   "end": 30.396
+  },
+  {
+   "i": 8,
+   "text": "Studies since then say the same. It just annoys everyone around you.",
+   "start": 30.596,
+   "end": 34.609
+  }
+ ]
+}

@@ -2,6 +2,9 @@
 
 Each run: trends with proof, yesterday's experiment result, then one line per slot (format, theme, why) and ONE experiment with its success measure. Mix about 70% exploit / 30% explore. Formats: story, gag, curiosity, series, countdown, hindi-guide, hindi-news.
 
+## STOPPED 31 Dec 2026 - NEW DIRECTION (read this first)
+Ankush asked for a change on 31 Dec: no more GTA streamer-clip Shorts as the main format. The twice-daily task is switched off. The new format is animated body Shorts, see animated/README.md. TT-057 (ghost pit) is built and not uploaded; upload it only if Ankush asks. The rules below describe the old GTA task.
+
 ## STANDING RULES (updated 23 Dec 2026 - every run reads this first; keep this section on top)
 Ankush asked on 23 Dec to improve and restart this task. Where the task prompt has older numbers or limits, use these. The safety rules in the prompt (NEVER list, no spoilers, 2 sources, private + publishAt) stay as they are.
 

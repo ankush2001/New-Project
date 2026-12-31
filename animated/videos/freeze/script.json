@@ -1,0 +1,52 @@
+{
+ "voice": "am_michael",
+ "speed": 1.08,
+ "lead": 0.08,
+ "outro": 0.45,
+ "gap": 0.2,
+ "music": "bed",
+ "title": "What Actually Happens When You Get Brain Freeze?",
+ "sources": [
+  "UCLA Health, The physiology of the ice cream headache",
+  "Houston Methodist, What causes brain freeze (Jun 2020)",
+  "Johns Hopkins Medicine, How to ease brain freeze"
+ ],
+ "lines": [
+  {
+   "text": "When you get brain freeze, your brain isn't actually freezing.",
+   "caps": "When you get | *brain freeze | your *brain | *isn't actually | *freezing"
+  },
+  {
+   "text": "Something icy hits the roof of your mouth,",
+   "caps": "Something *icy | *hits the roof | of your *mouth"
+  },
+  {
+   "text": "and the tiny blood vessels there squeeze shut to save heat.",
+   "caps": "and the tiny | *blood vessels | there *squeeze | shut to | *save heat"
+  },
+  {
+   "text": "Then they burst wide open, and warm blood comes flooding back.",
+   "caps": "Then they | *burst wide | *open and | *warm blood | comes *flooding | *back"
+  },
+  {
+   "text": "That sudden rush sets off the biggest nerve in your face,",
+   "caps": "That *sudden | *rush sets off | the *biggest | *nerve | in your *face"
+  },
+  {
+   "text": "and it fires a pain signal straight to your brain.",
+   "caps": "and it *fires | a *pain signal | *straight to | your *brain"
+  },
+  {
+   "text": "But your brain gets the address wrong. It thinks the pain is in your forehead.",
+   "caps": "But your *brain | gets the | *address | *wrong | It *thinks | the *pain | is in your | *forehead"
+  },
+  {
+   "text": "The fix? Press your tongue to the roof of your mouth and warm it up.",
+   "caps": "The *fix? | *Press your | *tongue to | the *roof of | your *mouth | and *warm it up"
+  },
+  {
+   "text": "Or, you know, slow down.",
+   "caps": "Or you *know | slow *down"
+  }
+ ]
+}

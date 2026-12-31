@@ -1,0 +1,54 @@
+{
+ "voice": "am_michael",
+ "speed": 1.08,
+ "lead": 0.08,
+ "outro": 0.45,
+ "gap": 0.2,
+ "music": "tension",
+ "title": "What Actually Happens When You Crack Your Knuckles?",
+ "sources": [
+  "Kawchuk et al., PLOS ONE 2015 (real-time MRI, cavity formation)",
+  "Science News, Apr 2015: cavity opens at the pop, can last about 20 minutes",
+  "Harvard Health: studies found no higher arthritis risk; possible reduced grip strength reported",
+  "Snopes: 2011, 2016, 2017, 2018 studies",
+  "Unger, Arthritis & Rheumatism 1998"
+ ],
+ "lines": [
+  {
+   "text": "When you crack your knuckles, that pop is not your bones.",
+   "caps": "When you | *crack your | *knuckles | that *pop | is *not | your *bones"
+  },
+  {
+   "text": "Inside your finger, two bones meet in a pocket of slippery fluid.",
+   "caps": "Inside your *finger | two *bones | *meet in a | pocket of | *slippery fluid"
+  },
+  {
+   "text": "Pull them apart, and the pressure suddenly drops,",
+   "caps": "*Pull them | *apart and | the *pressure | suddenly *drops"
+  },
+  {
+   "text": "until a hollow bubble snaps open inside the joint.",
+   "caps": "until a | hollow *bubble | *snaps open | inside the *joint"
+  },
+  {
+   "text": "Scientists filmed it in an MRI, and that's the moment it goes pop.",
+   "caps": "Scientists | *filmed it | in an *MRI | and that's | the *moment | it goes *pop"
+  },
+  {
+   "text": "The bubble can hang around for twenty minutes, so you can't crack it again until it's gone.",
+   "caps": "The *bubble | can *hang around | for *20 minutes | so you *can't | *crack it again | until it's *gone"
+  },
+  {
+   "text": "So does it give you arthritis?",
+   "caps": "So does it | give you *arthritis?"
+  },
+  {
+   "text": "One doctor cracked only his left hand for fifty years, and found no arthritis in either one.",
+   "caps": "One *doctor | *cracked only | his *left hand | for *50 years | and found | *no arthritis | in *either one"
+  },
+  {
+   "text": "Studies since then say the same. It just annoys everyone around you.",
+   "caps": "*Studies since | then say | the *same | It just *annoys | *everyone | around *you"
+  }
+ ]
+}

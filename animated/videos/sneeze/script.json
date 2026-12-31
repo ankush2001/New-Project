@@ -1,0 +1,51 @@
+{
+ "voice": "am_michael",
+ "speed": 1.08,
+ "lead": 0.08,
+ "outro": 0.45,
+ "gap": 0.2,
+ "music": "tension",
+ "title": "What Actually Happens When You Hold In a Sneeze?",
+ "sources": [
+  "Live Science on BMJ Case Reports, Dec 2023: 2 mm windpipe tear after pinched nose + closed mouth, airway pressure can exceed 20x normal, healed on CT after five weeks",
+  "CBS News on BMJ Case Reports, Jan 2018: throat rupture, popping, air bubbles in neck; injury 'exceedingly rare'"
+ ],
+ "lines": [
+  {
+   "text": "What actually happens when you hold in a sneeze?",
+   "caps": "What *actually | happens when | you *hold in | a *sneeze?"
+  },
+  {
+   "text": "Your lungs fire out a blast of air,",
+   "caps": "Your *lungs | fire out | a *blast | of *air"
+  },
+  {
+   "text": "and it races up your windpipe.",
+   "caps": "and it *races | up your *windpipe"
+  },
+  {
+   "text": "But your nose and mouth are shut, so it has nowhere to go.",
+   "caps": "But your *nose | and *mouth | are *shut | so it has | *nowhere to go"
+  },
+  {
+   "text": "The pressure in your airway can jump to more than twenty times normal.",
+   "caps": "The *pressure | in your *airway | can *jump | to more than | *20 times | *normal"
+  },
+  {
+   "text": "One man did this in his car, and it tore a tiny hole in his windpipe.",
+   "caps": "One *man | did this | in his *car | and it *tore | a tiny *hole | in his *windpipe"
+  },
+  {
+   "text": "Air leaked into his neck, and it swelled up and crackled.",
+   "caps": "Air *leaked | into his *neck | and it *swelled | up and *crackled"
+  },
+  {
+   "text": "That's extremely rare, and he healed in five weeks.",
+   "caps": "That's *extremely | *rare and he | *healed | in *five weeks"
+  },
+  {
+   "text": "But next time, just let it out.",
+   "caps": "But next *time | just let it *out"
+  }
+ ]
+}

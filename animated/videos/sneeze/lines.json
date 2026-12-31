@@ -1,0 +1,61 @@
+{
+ "duration": 27.494,
+ "voice": "am_michael",
+ "speed": 1.08,
+ "lines": [
+  {
+   "i": 0,
+   "text": "What actually happens when you hold in a sneeze?",
+   "start": 0.08,
+   "end": 2.413
+  },
+  {
+   "i": 1,
+   "text": "Your lungs fire out a blast of air,",
+   "start": 2.613,
+   "end": 4.633
+  },
+  {
+   "i": 2,
+   "text": "and it races up your windpipe.",
+   "start": 5.063,
+   "end": 6.604
+  },
+  {
+   "i": 3,
+   "text": "But your nose and mouth are shut, so it has nowhere to go.",
+   "start": 6.804,
+   "end": 10.182
+  },
+  {
+   "i": 4,
+   "text": "The pressure in your airway can jump to more than twenty times normal.",
+   "start": 10.382,
+   "end": 14.243
+  },
+  {
+   "i": 5,
+   "text": "One man did this in his car, and it tore a tiny hole in his windpipe.",
+   "start": 14.443,
+   "end": 18.641
+  },
+  {
+   "i": 6,
+   "text": "Air leaked into his neck, and it swelled up and crackled.",
+   "start": 18.841,
+   "end": 21.919
+  },
+  {
+   "i": 7,
+   "text": "That's extremely rare, and he healed in five weeks.",
+   "start": 22.119,
+   "end": 24.996
+  },
+  {
+   "i": 8,
+   "text": "But next time, just let it out.",
+   "start": 25.196,
+   "end": 26.844
+  }
+ ]
+}
